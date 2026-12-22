@@ -60,7 +60,7 @@
         <span class="lb-who"><b class="lb-name">${esc(p.name)}</b>${vip(p)}<span class="lb-sub">${b.sub(p)}</span></span>
         <span class="lb-val">${b.value(p)}</span>
       </li>`).join('');
-    root.innerHTML = `<ol class="lb-podium">${podium}</ol>${list ? `<ol class="lb-list">${list}</ol>` : ''}`;
+    root.innerHTML = `<ol class="lb-podium lb-n${Math.min(3, rows.length)}">${podium}</ol>${list ? `<ol class="lb-list">${list}</ol>` : ''}`;
   }
 
   function select(k, focus) {

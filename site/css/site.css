@@ -634,3 +634,6 @@ section[id] { scroll-margin-top: 80px; }
   .lb-pod-2 { order: 1; } .lb-pod-3 { order: 2; }
   .lb-row { padding: 11px 12px; gap: 10px; }
 }
+.lb-podium.lb-n1 { grid-template-columns: minmax(0, 300px); justify-content: center; }
+.lb-podium.lb-n2 { grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; }
+.lb-podium.lb-n1 .lb-pod-1, .lb-podium.lb-n2 .lb-pod-1 { grid-column: auto; order: 0; }
