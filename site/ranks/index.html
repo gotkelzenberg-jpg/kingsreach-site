@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ranks · Kings Reach</title>
+  <meta name="description" content="The eight ranks of Kings Reach, from Peasant to the King’s Council: what each costs, what it unlocks, and how prestige works.">
+  <meta name="theme-color" content="#0c0b0a">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta property="og:title" content="Ranks · Kings Reach">
+  <meta property="og:description" content="A medieval economy survival Minecraft server. Join at play.kingsreach.net">
+  <meta property="og:image" content="https://kingsreach.net/img/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="page-ranks">
+<a class="skip" href="#main">Skip to content</a>
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-peasant" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a958c"/><stop offset="1" stop-color="#4d4a45"/></linearGradient>
+    <linearGradient id="g-farmhand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb36a"/><stop offset="1" stop-color="#2f5a2c"/></linearGradient>
+    <linearGradient id="g-craftsman" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d1a466"/><stop offset="1" stop-color="#6e4a22"/></linearGradient>
+    <linearGradient id="g-merchant" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fc1b0"/><stop offset="1" stop-color="#1d5a55"/></linearGradient>
+    <linearGradient id="g-knight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8aa7d6"/><stop offset="1" stop-color="#2a3d6e"/></linearGradient>
+    <linearGradient id="g-baron" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b08ad8"/><stop offset="1" stop-color="#4a2a78"/></linearGradient>
+    <linearGradient id="g-lord" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d46a6a"/><stop offset="1" stop-color="#6a1c22"/></linearGradient>
+    <linearGradient id="g-council" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".55" stop-color="#d6a64a"/><stop offset="1" stop-color="#7a5418"/></linearGradient>
+    <linearGradient id="g-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d78b"/><stop offset="1" stop-color="#8a6324"/></linearGradient>
+    <path id="shield" d="M50 6 86 17v30c0 24-16 40-36 48C30 87 14 71 14 47V17Z"/>
+  </defs>
+  <symbol id="i-hoe" viewBox="0 0 24 24"><path d="M5.5 19.5 16 9"/><path d="M12.5 5.5h7v3.2"/></symbol>
+  <symbol id="i-wheat" viewBox="0 0 24 24"><path d="M12 21V7.5"/><path d="M12 8c-2.2-.8-3.4-2.8-3.4-5 2.2.3 3.4 2.2 3.4 5Zm0 0c2.2-.8 3.4-2.8 3.4-5-2.2.3-3.4 2.2-3.4 5Z"/><path d="M12 13.5c-2.3-.7-3.6-2.6-3.6-4.8 2.3.4 3.6 2.1 3.6 4.8Zm0 0c2.3-.7 3.6-2.6 3.6-4.8-2.3.4-3.6 2.1-3.6 4.8Z"/></symbol>
+  <symbol id="i-anvil" viewBox="0 0 24 24"><path d="M3.5 7h12c0 3 2 4.2 5 4.2v2H9l-1.3 3h7.8V20H6.5v-3.8l1.4-3C5.3 12.6 3.5 10.2 3.5 7Z"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="6.5" rx="6.5" ry="2.6"/><path d="M5.5 6.5v5c0 1.5 2.9 2.6 6.5 2.6s6.5-1.1 6.5-2.6v-5"/><path d="M5.5 11.5v5c0 1.5 2.9 2.6 6.5 2.6s6.5-1.1 6.5-2.6v-5"/></symbol>
+  <symbol id="i-sword" viewBox="0 0 24 24"><path d="M20 4 10.5 13.5"/><path d="M20 4h-4.2M20 4v4.2"/><path d="m7.8 11.8 4.4 4.4"/><path d="m10 14-5.5 5.5"/></symbol>
+  <symbol id="i-helm" viewBox="0 0 24 24"><path d="M5 13.5a7 7 0 0 1 14 0V19H5Z"/><path d="M12 6.5V3.2"/><path d="M8.5 13.5h7"/><path d="M12 13.5V19"/></symbol>
+  <symbol id="i-castle" viewBox="0 0 24 24"><path d="M3.5 20V8.5h3v2h2.2v-2h2.1v2h2.4v-2h2.1v2h2.2v-2h3V20Z"/><path d="M10 20v-3.8a2 2 0 0 1 4 0V20"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 8 4.3 4.2L12 5l4.7 7.2L21 8l-2 11H5Z"/><path d="M5 19h14"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M3.5 6.5 9 4l6 2.5 5.5-2.5v13.5L15 20l-6-2.5L3.5 20Z"/><path d="M9 4v13.5M15 6.5V20"/></symbol>
+  <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M7 4h11a2 2 0 0 1 0 4h-1v10a2 2 0 0 1-2 2H6a2 2 0 0 1 0-4h1Z"/><path d="M10 9h4M10 12.5h4"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M4 18 9.5 12.5l3.5 3.5L20 9"/><path d="M15 9h5v5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-fleur" viewBox="0 0 24 24"><path d="M12 3c-2 2.5-2 5 0 7.5 2-2.5 2-5 0-7.5Z"/><path d="M12 10.5c-3-3-7-2-6.5 1.5.4 2.5 3.6 2.6 4.5.5"/><path d="M12 10.5c3-3 7-2 6.5 1.5-.4 2.5-3.6 2.6-4.5.5"/><path d="M8.5 14.5h7M12 14.5V21"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24"><path d="M19.5 6.2A16 16 0 0 0 15.6 5l-.5 1a14.7 14.7 0 0 0-6.2 0l-.5-1a16 16 0 0 0-3.9 1.2C2 10 1.4 13.7 1.7 17.3a16 16 0 0 0 4.8 2.4l1-1.6a10 10 0 0 1-1.6-.8l.4-.3a11.4 11.4 0 0 0 11.4 0l.4.3c-.5.3-1 .6-1.6.8l1 1.6a16 16 0 0 0 4.8-2.4c.4-4.2-.7-7.8-2.9-11.1ZM8.7 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+
+<header class="site-header" id="top">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="/" aria-label="Kings Reach home"><img src="/img/logo-sm.webp" alt="" width="44" height="44"><span>KINGS REACH</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/explore/">Explore</a></li>
+      <li><a href="/ranks/" aria-current="page">Ranks</a></li>
+      <li><a href="/store/">Store</a></li>
+      <li><a href="/#community">Community</a></li>
+      <li><a href="/#community">Leaderboards <span class="soon">Soon</span></a></li>
+      <li><a href="/#join">Player Portal <span class="soon">Soon</span></a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="https://discord.gg/uSs4zet7ba" target="_blank" rel="noopener"><svg fill="none"><use href="/#i-discord"/></svg>Discord</a>
+      <a class="btn btn-gold btn-sm" href="/#join">Play now</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><use href="/#i-menu"/></svg></button>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="page-hero-media"><img src="/img/portal-map.webp" alt="" width="2239" height="960" fetchpriority="high" style="object-position:center 60%"></div>
+    <div class="wrap page-hero-inner">
+      <span class="eyebrow reveal">Rank progression</span>
+      <h1 id="page-title" class="reveal" style="--d:.08s">Eight ranks.<br><em>One crown.</em></h1>
+      <p class="lead reveal" style="--d:.16s">Every rank is bought with Crowns you earn by working the land and trading. None of it is for sale in the store. Each rank opens new places to work, better pay and more of the story.</p>
+    </div>
+  </section>
+
+  <section class="section tight" id="how">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow centered">How it works</span>
+        <h2>Earn, sell, rise</h2>
+      </div>
+      <ol class="how-steps">
+        <li class="reveal"><span class="n">1</span><h3>Work the land</h3><p>Mine, farm, chop and fish in the work areas around spawn. They refill on their own, so there is always more.</p><code>/warp</code></li>
+        <li class="reveal" style="--d:.06s"><span class="n">2</span><h3>Sell for Crowns</h3><p>Sell to the Royal Market, or trade with other players through stalls, chest shops and the auction house.</p><code>/sell all</code></li>
+        <li class="reveal" style="--d:.12s"><span class="n">3</span><h3>Buy your next rank</h3><p>When your purse is heavy enough, rank up. New areas open at once and the market pays you more.</p><code>/rankup</code></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section bg-stone" id="ladder">
+    <div class="wrap narrow">
+      <div class="section-head center reveal">
+        <span class="eyebrow centered">The ladder</span>
+        <h2>From Peasant to the King’s Council</h2>
+        <p class="lead">The whole climb costs ♔ 1,059,000. Here is everything each rank opens.</p>
+      </div>
+      <div class="rr-list">
+        <article class="rr reveal" id="peasant">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-peasant)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#f4ecda" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><use href="#i-hoe" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank I</span><h3>Peasant</h3><span class="rr-price">Free</span></div>
+            <p>Everyone arrives with empty pockets. Break stone, bring in the wheat and sell your first goods at the Royal Market.</p>
+            <ul class="chips"><li>Stone quarry</li><li>Wheat terraces</li><li>Chicken coop and pig pen</li><li>1 home</li></ul>
+            <div class="rr-meta"><span class="rr-bonus muted">Base prices</span></div>
+          </div>
+        </article>
+        <article class="rr reveal" id="farmhand">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-farmhand)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#f4ecda" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-wheat" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank II</span><h3>Farmhand</h3><span class="rr-price">♔ 1,000</span></div>
+            <p>The forest and the sea open up. Fell timber in the lumber grove, cast a line off the pier and take a room at the inn.</p>
+            <ul class="chips"><li>Lumber grove</li><li>Carrot and potato terraces</li><li>Fishing pier</li><li>2 homes</li><li>Rent an inn room</li></ul>
+            <div class="rr-meta"><span class="rr-bonus muted">Base prices</span><span class="rr-total">♔ 1,000 total to here</span></div>
+          </div>
+        </article>
+        <article class="rr reveal" id="craftsman">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-craftsman)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#f4ecda" stroke-width="1.5" stroke-linejoin="round"><use href="#i-anvil" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank III</span><h3>Craftsman</h3><span class="rr-price">♔ 3,000</span></div>
+            <p>Set up shop. Rent a stall in the square, open chest shops and have Hilda forge better tools.</p>
+            <ul class="chips"><li>Clay and sand pit</li><li>Sugarcane stream</li><li>Apiary</li><li>3 homes</li><li>Chest shops and small stalls</li><li>Blacksmith's forge</li></ul>
+            <div class="rr-meta"><span class="rr-bonus">+2% sell prices</span><span class="rr-total">♔ 4,000 total to here</span></div>
+          </div>
+        </article>
+        <article class="rr reveal" id="merchant">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-merchant)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#f4ecda" stroke-width="1.5" stroke-linejoin="round"><use href="#i-coins" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank IV</span><h3>Merchant</h3><span class="rr-price">♔ 9,000</span></div>
+            <p>Trade in bulk. Work the coal mine, take on contracts from the board and run a medium stall.</p>
+            <ul class="chips"><li>Coal mine</li><li>Sheep pasture</li><li>4 homes</li><li>Medium stalls</li><li>Contract board</li></ul>
+            <div class="rr-meta"><span class="rr-bonus">+5% sell prices</span><span class="rr-total">♔ 13,000 total to here</span></div>
+          </div>
+        </article>
+        <article class="rr reveal" id="knight">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-knight)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#f4ecda" stroke-width="1.6" stroke-linecap="round"><use href="#i-sword" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank V</span><h3>Knight</h3><span class="rr-price">♔ 26,000</span></div>
+            <p>Take up the sword. Raid the Catacombs, chase bounties, ride in the jousts and claim land in town.</p>
+            <ul class="chips"><li>Iron mine</li><li>Cattle field</li><li>Catacombs arena</li><li>5 homes</li><li>Town land claims</li><li>Bounty board</li></ul>
+            <div class="rr-meta"><span class="rr-bonus">+7% sell prices</span><span class="rr-total">♔ 39,000 total to here</span></div>
+          </div>
+        </article>
+        <article class="rr reveal" id="baron">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-baron)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#f4ecda" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><use href="#i-helm" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank VI</span><h3>Baron</h3><span class="rr-price">♔ 80,000</span></div>
+            <p>Gold and glory. Mine gold, follow treasure maps into the resource world and brave the Barrow.</p>
+            <ul class="chips"><li>Gold mine</li><li>Berry vineyard</li><li>Barrow arena</li><li>6 homes</li><li>Large stalls</li><li>/workbench</li><li>Treasure maps</li></ul>
+            <div class="rr-meta"><span class="rr-bonus">+10% sell prices</span><span class="rr-total">♔ 119,000 total to here</span></div>
+          </div>
+        </article>
+        <article class="rr reveal" id="lord">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-lord)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#f4ecda" stroke-width="1.5" stroke-linejoin="round"><use href="#i-castle" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank VII</span><h3>Lord</h3><span class="rr-price">♔ 240,000</span></div>
+            <p>The deep mine opens its diamonds, lapis and redstone, and a manor plot waits beside the castle.</p>
+            <ul class="chips"><li>Deep mine (diamond, lapis, redstone)</li><li>Nether wart cellar</li><li>8 homes</li><li>Manor plot by the castle</li></ul>
+            <div class="rr-meta"><span class="rr-bonus">+12% sell prices</span><span class="rr-total">♔ 359,000 total to here</span></div>
+          </div>
+        </article>
+        <article class="rr reveal" id="kings-council">
+          <div class="rr-emblem"><svg viewBox="0 0 100 100"><use href="#shield" fill="url(#g-council)" stroke="url(#g-rim)" stroke-width="3"/><g transform="translate(30 28) scale(1.65)" fill="none" stroke="#3a2708" stroke-width="1.7" stroke-linejoin="round"><use href="#i-crown" width="24" height="24"/></g></svg></div>
+          <div class="rr-body">
+            <div class="rr-top"><span class="rr-tier">Rank VIII</span><h3>King's Council</h3><span class="rr-price">♔ 700,000</span></div>
+            <p>Take your seat in the throne room, hunt the royal grounds and face Vorthax’s champion in the Dragon’s Keep.</p>
+            <ul class="chips"><li>Royal hunting grounds</li><li>Dragon's Keep</li><li>10 homes</li><li>Council seat in the throne room</li></ul>
+            <div class="rr-meta"><span class="rr-bonus">+15% sell prices</span><span class="rr-total">♔ 1,059,000 total to here</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prestige">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">After the crown</span>
+          <h2>Prestige</h2>
+          <p class="lead">Reach the King’s Council and finish the Shattered Charter, and you can start the climb again with a new chapter of the story ahead of you.</p>
+          <p class="muted-p">The ceremony takes place in the throne room before King Edric. You go back to Peasant, but you keep your Crowns, items, builds, homes, claims, cosmetics and titles.</p>
+        </div>
+        <ul class="stats reveal" style="--d:.08s">
+          <li><b>♔ 1,000,000</b><span>to prestige the first time, then 25% more each time</span></li>
+          <li><b>★ I, II, III…</b><span>a permanent badge before your name in chat and tab</span></li>
+          <li><b>+2%</b><span>sell prices for every prestige, up to +10%</span></li>
+          <li><b>+25%</b><span>on every rank’s price each time you climb again</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="wrap center">
+      <span class="eyebrow centered reveal">Your story starts today</span>
+      <h2 class="reveal">The kingdom is waiting</h2>
+      <div class="cta-row reveal">
+        <button class="ip" type="button" data-copy="play.kingsreach.net" aria-label="Copy server address play.kingsreach.net"><span class="ip-label">Java</span><span class="ip-addr">play.kingsreach.net</span><span class="ip-copy"><svg fill="none" stroke="currentColor" stroke-width="1.8"><use href="#i-copy"/></svg><span>Copy</span></span></button>
+        <a class="btn btn-ghost" href="https://discord.gg/uSs4zet7ba" rel="noopener">Join the Discord</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="/"><img src="/img/logo-sm.webp" alt="" width="56" height="56"><span>KINGS REACH</span></a>
+        <p>A medieval economy survival server. Rise from nothing. Build your kingdom.</p>
+        <p><b style="color:var(--ivory)">play.kingsreach.net</b></p>
+      </div>
+      <div><h4>Play</h4><ul><li><a href="/#join">How to join</a></li><li><a href="/ranks/">Ranks</a></li><li><a href="/explore/">The realm</a></li></ul></div>
+      <div><h4>Community</h4><ul><li><a href="https://discord.gg/uSs4zet7ba" target="_blank" rel="noopener">Discord</a></li><li><a href="/#community">News</a></li><li><span style="color:var(--muted)">Leaderboards · soon</span></li></ul></div>
+      <div><h4>Store</h4><ul><li><a href="/store/">VIP ranks</a></li><li><span style="color:var(--muted)">Cosmetics · soon</span></li><li><span style="color:var(--muted)">Player portal · soon</span></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Kings Reach. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span><span>Artwork is illustrative.</span></div>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="/js/site.js" defer></script>
+</body>
+</html>
