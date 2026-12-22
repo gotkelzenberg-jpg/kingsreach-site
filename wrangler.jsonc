@@ -13,7 +13,7 @@
     "PKG_FEAST_WARDROBE": "7899932", "PKG_FEAST_COMMON": "7899934",
     "PKG_FEAST_ROYAL": "7899935", "PKG_FEAST_DRAGON": "7899937",
     // Discord application for sign-in. The client ID is public; the client secret is a Cloudflare secret.
-    "DISCORD_CLIENT_ID": ""
+    "DISCORD_CLIENT_ID": "1584956392392101951"
   },
   // Player portal: linked accounts and stats. Secrets set in Cloudflare: DISCORD_CLIENT_SECRET, SESSION_SECRET, BRIDGE_KEY.
   "d1_databases": [
