@@ -6,6 +6,13 @@
   "workers_dev": true,
   "preview_urls": true,
   "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // Tebex: the public token is meant to be public. Never put the private key or server secret here.
+  "vars": {
+    "TEBEX_TOKEN": "15mtm-67dd94b571ea19f5fecd76bfb99bc37efe0b18de",
+    "PKG_COURTIER": "7899925", "PKG_NOBLE": "7899926", "PKG_REGENT": "7899928",
+    "PKG_FEAST_WARDROBE": "7899932", "PKG_FEAST_COMMON": "7899934",
+    "PKG_FEAST_ROYAL": "7899935", "PKG_FEAST_DRAGON": "7899937"
+  },
   "routes": [
     { "pattern": "kingsreach.net", "custom_domain": true },
     { "pattern": "www.kingsreach.net", "custom_domain": true }
