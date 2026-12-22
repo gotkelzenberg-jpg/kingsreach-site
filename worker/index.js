@@ -1,5 +1,6 @@
 // Kings Reach Worker: serves the site's static files and a small API.
-// /api/status  live server status (Minecraft server list ping), cached for 30 seconds.
+// /api/status          live server status (Minecraft server list ping), cached for 30 seconds.
+// /api/store/checkout  makes a Tebex basket for a player and returns its checkout link.
 import { connect } from 'cloudflare:sockets';
 
 const MC_HOST = '54.39.73.87';
@@ -9,6 +10,7 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === '/api/status') return status(request, ctx);
+    if (url.pathname === '/api/store/checkout') return checkout(request, env, url);
     const res = await env.ASSETS.fetch(request);
     return withHeaders(res, url.pathname);
   },
@@ -68,4 +70,37 @@ async function ping(host, port, timeoutMs) {
     }
   })();
   try { return await Promise.race([run, timer]); } finally { try { sock.close(); } catch {} }
+}
+
+// ---------- store ----------
+// Set TEBEX_TOKEN (the webstore's public token) and each package's ident in wrangler.jsonc vars.
+// The token is public by design; no secret is needed to create a basket.
+const ITEMS = { courtier: 'PKG_COURTIER', noble: 'PKG_NOBLE', regent: 'PKG_REGENT', feast: 'PKG_FEAST' };
+const TEBEX = 'https://headless.tebex.io/api';
+
+async function checkout(request, env, url) {
+  const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
+  let body; try { body = await request.json(); } catch { return json({ error: 'Bad request' }, 400); }
+  const username = String(body.username || '').trim();
+  const pkg = env[ITEMS[body.item]];
+  if (!/^[A-Za-z0-9_]{3,16}$/.test(username)) return json({ error: 'Enter a valid Minecraft name.' }, 400);
+  if (!ITEMS[body.item]) return json({ error: 'Unknown item.' }, 400);
+  if (!env.TEBEX_TOKEN || !pkg) return json({ error: 'The store opens at launch. Join the Discord to hear first.' }, 503);
+  const origin = url.origin, tok = encodeURIComponent(env.TEBEX_TOKEN);
+  const post = (path, data) => fetch(TEBEX + path, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+  try {
+    const b = await post(`/accounts/${tok}/baskets`, { username, complete_url: `${origin}/store/?thanks`, cancel_url: `${origin}/store/`, complete_auto_redirect: true, custom: { item: body.item } });
+    if (!b.ok) throw new Error('basket ' + b.status);
+    const ident = (await b.json()).data.ident;
+    let a = await post(`/baskets/${ident}/packages`, { package_id: String(pkg), quantity: 1 });
+    if (a.status === 404) a = await post(`/accounts/${tok}/${ident}/packages`, { package_id: String(pkg), quantity: 1 });
+    if (!a.ok) throw new Error('package ' + a.status);
+    const link = (await a.json()).data?.links?.checkout;
+    if (!link) throw new Error('no checkout link');
+    return json({ url: link });
+  } catch (e) {
+    console.log('checkout failed', e.message);
+    return json({ error: 'Checkout is unavailable right now. Please try again shortly.' }, 502);
+  }
 }
