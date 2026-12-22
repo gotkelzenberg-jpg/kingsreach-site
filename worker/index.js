@@ -1,7 +1,9 @@
 // Kings Reach Worker: serves the site's static files and a small API.
 // /api/status          live server status (Minecraft server list ping), cached for 30 seconds.
 // /api/store/checkout  makes a Tebex basket for a player and returns its checkout link.
+// /api/auth, /api/me, /api/link, /api/bridge, /api/leaderboard: see portal.js
 import { connect } from 'cloudflare:sockets';
+import { portal } from './portal.js';
 
 const MC_HOST = '54.39.73.87';
 const MC_PORT = 25569;
@@ -11,6 +13,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === '/api/status') return status(request, ctx);
     if (url.pathname === '/api/store/checkout') return checkout(request, env, url);
+    if (/^\/api\/(auth|me|link|bridge|leaderboard)(\/|$)/.test(url.pathname)) return portal(request, env, url);
     const res = await env.ASSETS.fetch(request);
     return withHeaders(res, url.pathname);
   },

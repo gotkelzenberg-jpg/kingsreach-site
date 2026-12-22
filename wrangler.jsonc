@@ -11,8 +11,14 @@
     "TEBEX_TOKEN": "15mtm-67dd94b571ea19f5fecd76bfb99bc37efe0b18de",
     "PKG_COURTIER": "7899925", "PKG_NOBLE": "7899926", "PKG_REGENT": "7899928",
     "PKG_FEAST_WARDROBE": "7899932", "PKG_FEAST_COMMON": "7899934",
-    "PKG_FEAST_ROYAL": "7899935", "PKG_FEAST_DRAGON": "7899937"
+    "PKG_FEAST_ROYAL": "7899935", "PKG_FEAST_DRAGON": "7899937",
+    // Discord application for sign-in. The client ID is public; the client secret is a Cloudflare secret.
+    "DISCORD_CLIENT_ID": ""
   },
+  // Player portal: linked accounts and stats. Secrets set in Cloudflare: DISCORD_CLIENT_SECRET, SESSION_SECRET, BRIDGE_KEY.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "kingsreach", "database_id": "e9741616-7bda-45c7-b589-2c102804e63d" }
+  ],
   "routes": [
     { "pattern": "kingsreach.net", "custom_domain": true },
     { "pattern": "www.kingsreach.net", "custom_domain": true }
