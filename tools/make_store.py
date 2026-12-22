@@ -117,14 +117,14 @@ page = f'''{head}<body class="page-store">
         <div class="feast-body">
           <span class="eyebrow">A gift to the realm</span>
           <h2>Throw a Royal Feast</h2>
-          <p>Treat everyone in the realm. When your feast begins, <b>every player online gets a free Wardrobe key</b>, and the whole server hears whose table they are eating at.</p>
+          <p>Treat the whole realm. Buy one Wardrobe key and <b>everyone online gets one too</b>, you included, and the whole server hears whose table they are eating at.</p>
           <ul>
-            <li>{CK}<span>A free Wardrobe key for every player online</span></li>
+            <li>{CK}<span>A Wardrobe key for you and every player online</span></li>
             <li>{CK}<span>Your name announced in game and on Discord</span></li>
             <li>{CK}<span>The permanent <b>Feastgiver</b> title for you</span></li>
           </ul>
           <div class="vip-foot"><button class="btn btn-gold buy" type="button" data-buy="feast">Throw a feast · $2.99</button><span class="note">One-time purchase</span></div>
-          <p class="fine">You don't get a key from your own feast. You're paying for a gift to the realm, and the Feastgiver title is your reward.</p>
+          <p class="fine">Wardrobe keys hold cosmetics only: trails, titles and banners. They never give gear, Crowns or any advantage.</p>
         </div>
       </article>
     </div>
