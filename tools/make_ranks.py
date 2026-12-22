@@ -6,13 +6,13 @@ ranks = yaml.safe_load(open(root / 'data/ranks.yml'))['ranks']
 ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
 BLURB = {
     'peasant': 'Everyone arrives with empty pockets. Break stone, bring in the wheat and sell your first goods at the Royal Market.',
-    'farmhand': 'The forest and the sea open up. Fell timber in the lumber grove, cast a line off the pier and take a room at the inn.',
+    'farmhand': 'The forest and the sea open up. Fell timber in the lumber grove, cast a line off the pier and claim more land in the Wild.',
     'craftsman': 'Set up shop. Rent a stall in the square, open chest shops and have Hilda forge better tools.',
-    'merchant': 'Trade in bulk. Work the coal mine, take on contracts from the board and run a medium stall.',
-    'knight': 'Take up the sword. Raid the Catacombs, chase bounties, ride in the jousts and claim land in town.',
+    'merchant': 'Trade in bulk. Work the coal mine, fill contracts, run a medium stall and lead caravans through the Wild.',
+    'knight': 'Take up the sword. Raid the Catacombs, hunt wanted criminals for their bounties and ride in the jousts.',
     'baron': 'Gold and glory. Mine gold, follow treasure maps into the resource world and brave the Barrow.',
-    'lord': 'The deep mine opens its diamonds, lapis and redstone, and a manor plot waits beside the castle.',
-    'kings_council': 'Take your seat in the throne room, hunt the royal grounds and face Vorthax’s champion in the Dragon’s Keep.',
+    'lord': 'The deep mine opens its diamonds, lapis and redstone, and royal treasure maps send you after the richest hoards.',
+    'kings_council': 'Hunt the royal grounds, face Vorthax’s champion in the Dragon’s Keep, and when you’re ready, prestige into a new story.',
 }
 
 

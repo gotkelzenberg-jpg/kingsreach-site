@@ -1,0 +1,38 @@
+# Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
+updates:
+  - title: "The Hollow Crown"
+    date: "2026-12-22"
+    tag: "Story"
+    lead: "The Charter is whole, but the King wears copper. A new story for everyone who prestiges."
+    points:
+      - "The Prestige 1 storyline, The Hollow Crown: eight chapters from the back alleys to Dragon's Keep, ending with the title Crownwarden."
+      - "The Sheriff's Deputies: hunt bandits and wanted criminals for Sheriff Coleman and earn Deputy, Bounty Hunter and Thief-Taker."
+      - "The Road Guild: run caravans for Guildmistress Ysolde and become the realm's Roadmaster."
+      - "Two new daily quests: sell the market what it's short of, and clear the bandits off the roads."
+  - title: "Law and Trade"
+    date: "2026-12-22"
+    tag: "Major update"
+    lead: "Prices move, crimes have consequences, and the roads are dangerous."
+    points:
+      - "A living market: selling lots of one thing lowers its price for everyone until the market recovers. The crier calls out goods in short supply that pay extra."
+      - "Merchant caravans: lead a pack mule through the Wild to a trading post for a fat profit, if bandits don't get it first."
+      - "Crime and justice: spawn is safe, but murder in the Wild makes you wanted. The Crown puts a bounty on your head, and the guards will haul you to the cells."
+      - "The Steward of the Realm: an elected player who sets the tax and issues decrees, and can be recalled. Elections open as the realm grows."
+  - title: "A Fairer Climb"
+    date: "2026-12-22"
+    tag: "Economy"
+    lead: "Rewards that matter at every rank, and a ladder worth climbing."
+    points:
+      - "Vote, daily, event and crate rewards now pay in hours of your rank's wages, so they're worth the same effort at every rank."
+      - "New rank prices from Craftsman up, and every rank now adds bonus claim blocks."
+      - "A Nether tab in the Royal Market: netherite, blaze rods, quartz and more."
+      - "The in-game /guide has new pages on making Crowns, events and extras."
+  - title: "Shops, Patches and Shady Dealings"
+    date: "2026-12-22"
+    tag: "Features"
+    lead: "More ways to trade, and a quieter way for the bold."
+    points:
+      - "Chest shops: Craftsmen and above can sell from a chest on their own land with a simple sign."
+      - "The Melon & Pumpkin Patch opens to Merchants."
+      - "Barnaby at the tavern has heard rumours of a man in the back alley who pays well for certain plants..."
+      - "Events now run on Central time: fishing at noon and 5 pm, jousting at 6 pm, King of the Hill at 7 pm."

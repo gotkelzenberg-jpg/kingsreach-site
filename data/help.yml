@@ -1,0 +1,113 @@
+file-version: 3
+# The /help menu (also /guide). Edit freely; /kr reload picks changes up.
+# Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
+# Clicking a topic lists it in chat, where every command can be clicked.
+title: "Kings Reach Guide"
+topics:
+  commands:
+    slot: 20
+    icon: COMPASS
+    name: "<gold>Player commands"
+    lines:
+      - "/tutorial | A 3-minute tour of spawn (♔250 the first time)"
+      - "/spawn | Back to the Great Hall"
+      - "/warp | Market, farms, quarry, pier, guild, tourney"
+      - "/sethome | Set a home  ·  /home  ·  /homes"
+      - "/sell hand | Sell what you hold  ·  /sell all"
+      - "/market | Buy from the Royal Market"
+      - "/ah | Auction house  ·  /stall to rent a market stall"
+      - "/post | Letters, Crowns and gifts, even offline"
+      - "/daily | Daily login reward"
+      - "/arena | Raids  ·  /joust tourneys  ·  /den gambling"
+      - "/tpa | Ask to teleport to a player  ·  /msg to whisper"
+      - "/link | Link your account to kingsreach.net"
+      - "/rules | The Laws of the Realm"
+  claims:
+    slot: 21
+    icon: GOLDEN_SHOVEL
+    name: "<gold>Land claiming"
+    lines:
+      - "Claim land in the Wild to protect your builds. Spawn is already protected."
+      - "/wild | Ride out to a random spot in the Wild"
+      - "Hold a golden shovel and right-click two opposite corners to claim."
+      - "Right-click a claim corner with the shovel, then a new spot, to resize."
+      - "Right-click with a stick to see whose land you are on."
+      - "You start with claim blocks and earn more every hour you play."
+      - "/claimslist | Your claims and claim blocks"
+      - "/trust | Let a friend build on your claim  ·  /untrust"
+      - "/accesstrust | Let a friend use doors and buttons"
+      - "/containertrust | Let a friend open chests"
+      - "/chestshop | Sell from a chest on your own land (Craftsman+)"
+      - "/abandonclaim | Give up the claim you stand in"
+  ranks:
+    slot: 22
+    icon: GOLDEN_HELMET
+    name: "<gold>Ranking up"
+    lines:
+      - "Eight ranks: Peasant, Farmhand, Craftsman, Merchant, Knight, Baron, Lord, King's Council."
+      - "Each rank opens new work areas, better pay, more homes and new places."
+      - "Earn Crowns by working spawn's farms, forest, quarry and mines, then sell."
+      - "/ranks | Every rank, its price and what it unlocks"
+      - "/rankup | Buy your next rank"
+  prestige:
+    slot: 23
+    icon: NETHER_STAR
+    name: "<gold>Prestige"
+    lines:
+      - "Reach King's Council and finish the story to begin a new one."
+      - "Prestiging costs ♔1,500,000 and puts you back to Peasant. You keep your Crowns, items, builds, homes and titles."
+      - "Each prestige gives a ★ badge, rewards and +2% sell prices (up to +10%). Ranks cost 25% more each time."
+      - "/prestige | Requirements, rewards and the prestige button"
+      - "/prestige info | Your progress in chat"
+      - "/prestige history | Your past prestiges"
+  quests:
+    slot: 24
+    icon: WRITABLE_BOOK
+    name: "<gold>Quests"
+    lines:
+      - "Talk to townsfolk with a <yellow>!</yellow> over their head to start quests."
+      - "The main story, The Shattered Charter, runs through eight chapters."
+      - "/quests | Your journal: story, side quests, dailies and titles"
+      - "/keys | Crate keys you have earned"
+      - "/vote | Vote for the server for keys  ·  /voteshop"
+  money:
+    slot: 30
+    icon: GOLD_INGOT
+    name: "<gold>Making Crowns"
+    lines:
+      - "Work the farms, forest and mines at spawn, then sell what you gather."
+      - "/sell hand | Sell what you hold  ·  /sell all  ·  /worth to check a price"
+      - "/market | Buy from the Royal Market, including the new Nether tab"
+      - "/contracts | Fill the guild's big orders for extra pay (Merchant+)"
+      - "/forge | Sell crafted tools and armour to Hilda (Craftsman+)"
+      - "/ah | Auction your goods to other players"
+      - "/stall | Rent a market stall  ·  /chestshop for a shop on your land"
+      - "/treasure | Treasure maps for the bold (Baron+)"
+      - "Rewards from votes, dailies and events grow with your rank."
+      - "Prices move: flooding the market lowers a price, and the crier calls out goods in demand."
+      - "/steward | The elected Steward: tax, decrees, elections and recalls"
+  events:
+    slot: 31
+    icon: IRON_SWORD
+    name: "<gold>Events and raids"
+    lines:
+      - "Every day, Central time: fishing at noon and 5 pm, jousting at 6 pm, King of the Hill at 7 pm."
+      - "/koth | Where the hill is  ·  /koth go to ride out when it's on"
+      - "/joust | Enter the jousting tourney (Knight+)"
+      - "/arena | Raid the Catacombs, the Barrow and Dragon's Keep"
+      - "/bounty | Put a price on a head, or collect one (Knight+)"
+      - "/den | The Gambling Den  ·  /coinflip to bet another player"
+      - "/caravan | Lead a cargo mule through the Wild for profit (Merchant+). Bandits may strike."
+      - "/wanted | Your wanted level  ·  /wanted list for the most wanted"
+      - "Murder in the Wild or a caravan raid makes you wanted. Town guards arrest criminals: /bail to get out."
+  court:
+    slot: 32
+    icon: GOLDEN_HELMET
+    name: "<gold>Kits, cosmetics and more"
+    lines:
+      - "/kits | Free daily, weekly and monthly kits"
+      - "/cosmetics | Trails and titles to show off"
+      - "/runes | Custom enchant runes from the Runesmith"
+      - "/pwarp | Visit player warps, or make your own (Craftsman+)"
+      - "/vote | Vote daily for points  ·  /voteshop to spend them"
+      - "/vip | The Royal Court: monthly VIP ranks"
