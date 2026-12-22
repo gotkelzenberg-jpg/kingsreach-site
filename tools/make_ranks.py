@@ -74,7 +74,7 @@ body += f'''
           <p class="muted-p">The ceremony takes place in the throne room before King Edric. You go back to Peasant, but you keep your Crowns, items, builds, homes, claims, cosmetics and titles.</p>
         </div>
         <ul class="stats reveal" style="--d:.08s">
-          <li><b>♔ 1,000,000</b><span>to prestige the first time, then 25% more each time</span></li>
+          <li><b>♔ 1,500,000</b><span>to prestige the first time, then 25% more each time</span></li>
           <li><b>★ I, II, III…</b><span>a permanent badge before your name in chat and tab</span></li>
           <li><b>+2%</b><span>sell prices for every prestige, up to +10%</span></li>
           <li><b>+25%</b><span>on every rank’s price each time you climb again</span></li>

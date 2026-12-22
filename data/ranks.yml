@@ -1,7 +1,16 @@
 # The rank ladder, lowest first. The first rank is free and is LuckPerms' "default" group.
 # group:      the LuckPerms group for this rank
 # sell-bonus: multiplier on server market sell prices (1.05 = +5%)
+# wage:       what an hour of work at this rank roughly earns. Bonus rewards written as hours
+#             ("crowns: 30m", "crowns: 2h") pay that many hours of the player's wage, so votes, dailies
+#             and events matter at every rank without letting new players skip ranks.
+# commands:   run by the console when a player reaches this rank (%player% is filled in).
+#             acb = GriefPrevention bonus claim blocks.
 # unlocks:    lines shown in /ranks and /rankup (MiniMessage colors allowed)
+#
+# Pacing (0.17): about 2 months to King's Council for someone playing 2 hours a day and doing their
+# dailies, votes and events; about 250 hours of pure work.
+file-version: 2
 
 ranks:
   peasant:
@@ -10,6 +19,7 @@ ranks:
     group: default
     icon: WOODEN_HOE
     sell-bonus: 1.0
+    wage: 800
     unlocks: ["Stone quarry", "Wheat terraces", "Chicken coop and pig pen", "1 home"]
   farmhand:
     display: "<green>Farmhand"
@@ -17,49 +27,63 @@ ranks:
     group: farmhand
     icon: CARROT
     sell-bonus: 1.0
-    unlocks: ["Lumber grove", "Carrot and potato terraces", "Fishing pier", "2 homes", "Rent an inn room"]
+    wage: 1350
+    commands: ["acb %player% 400"]
+    unlocks: ["Lumber grove", "Carrot and potato terraces", "Fishing pier", "2 homes", "+400 claim blocks"]
   craftsman:
     display: "<yellow>Craftsman"
-    price: 3000
+    price: 3500
     group: craftsman
     icon: ANVIL
     sell-bonus: 1.02
-    unlocks: ["Clay and sand pit", "Sugarcane stream", "Apiary", "3 homes", "Chest shops on your land", "Small stalls", "Blacksmith's forge", "+2% sell prices"]
+    wage: 1900
+    commands: ["acb %player% 600"]
+    unlocks: ["Clay and sand pit", "Sugarcane stream", "Apiary", "Blacksmith's forge", "Chest shops on your land", "Small market stalls", "3 homes", "+600 claim blocks", "+2% sell prices"]
   merchant:
     display: "<aqua>Merchant"
-    price: 9000
+    price: 12000
     group: merchant
     icon: EMERALD
     sell-bonus: 1.05
-    unlocks: ["Coal mine", "Sheep pasture", "Melon & pumpkin patch", "4 homes", "Medium stalls", "Contract board", "+5% sell prices"]
+    wage: 2450
+    commands: ["acb %player% 800"]
+    unlocks: ["Coal mine", "Sheep pasture", "Melon & pumpkin patch", "Contract board", "Medium market stalls", "4 homes", "+800 claim blocks", "+5% sell prices"]
   knight:
     display: "<blue>Knight"
-    price: 26000
+    price: 38000
     group: knight
     icon: IRON_SWORD
     sell-bonus: 1.07
-    unlocks: ["Iron mine", "Cattle field", "Catacombs arena", "5 homes", "Town land claims", "Bounty board", "+7% sell prices"]
+    wage: 3500
+    commands: ["acb %player% 1200"]
+    unlocks: ["Iron mine", "Cattle field", "Catacombs raid", "Jousting tourney", "Bounty board", "/back", "5 homes", "+1,200 claim blocks", "+7% sell prices"]
   baron:
     display: "<light_purple>Baron"
-    price: 80000
+    price: 120000
     group: baron
     icon: GOLDEN_HELMET
     sell-bonus: 1.10
-    unlocks: ["Gold mine", "Berry vineyard", "Barrow arena", "6 homes", "Large stalls", "/workbench", "Treasure maps", "+10% sell prices"]
+    wage: 5400
+    commands: ["acb %player% 1600"]
+    unlocks: ["Gold mine", "Berry vineyard", "Barrow raid", "Large market stalls", "Weathered treasure maps", "/workbench", "6 homes", "+1,600 claim blocks", "+10% sell prices"]
   lord:
     display: "<red>Lord"
-    price: 240000
+    price: 360000
     group: lord
     icon: DIAMOND_PICKAXE
     sell-bonus: 1.12
-    unlocks: ["Deep mine (diamond, lapis, redstone)", "Nether wart cellar", "8 homes", "Manor plot by the castle", "+12% sell prices"]
+    wage: 8300
+    commands: ["acb %player% 2000"]
+    unlocks: ["Deep mine (diamond, lapis, redstone)", "Nether wart cellar", "Royal treasure maps", "/enderchest and /hat", "8 homes", "+2,000 claim blocks", "+12% sell prices"]
   kings_council:
     display: "<gold>King's Council"
-    price: 700000
+    price: 1050000
     group: kings_council
     icon: GOLDEN_HELMET
     sell-bonus: 1.15
-    unlocks: ["Royal hunting grounds", "Dragon's Keep", "10 homes", "Council seat in the throne room", "+15% sell prices"]
+    wage: 9000
+    commands: ["acb %player% 3000"]
+    unlocks: ["Royal hunting grounds", "Dragon's Keep raid", "/feed and /anvil", "10 homes", "+3,000 claim blocks", "+15% sell prices"]
 
 # Run by the console after a rank is bought. %player%, %group% and %rank% are filled in.
 # Each LuckPerms group should inherit the one below it, so "parent add" keeps every older perk and staff groups stay.

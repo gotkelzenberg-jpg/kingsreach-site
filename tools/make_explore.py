@@ -106,7 +106,7 @@ body += f'''
         <div class="reveal" style="--d:.08s">
 {head('The Wild', 'Claim your land', 'Below the island lies the Wild: open land to settle, build and make your own.', center=False)}
           <ul class="ticks">
-            <li>{CK}<span>Start with <b>500 claim blocks</b> and earn more every hour you play.</span></li>
+            <li>{CK}<span>Start with <b>500 claim blocks</b>, earn more every hour you play, and get a bonus with every rank (up to <b>+3,000</b> on the Council).</span></li>
             <li>{CK}<span>Buy extra claim blocks for <b>♔ 5</b> each.</span></li>
             <li>{CK}<span>Claim with a golden shovel. Trust friends to build, open chests or use doors.</span></li>
             <li>{CK}<span>Set homes to come back fast: 1 as a Peasant, up to 10 on the Council.</span></li>
