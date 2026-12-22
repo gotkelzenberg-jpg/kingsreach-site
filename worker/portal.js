@@ -1,6 +1,6 @@
 // Discord sign-in, Minecraft account linking, the player portal API and the game server bridge.
 //
-// Secrets (set in Cloudflare, never in this repo): DISCORD_CLIENT_SECRET, SESSION_SECRET, BRIDGE_KEY.
+// Secrets (set in Cloudflare, never in this repo): DISCORD_CLIENT_SECRET, SESSION_SECRET (or SESSION_KEY), BRIDGE_KEY.
 // Vars (wrangler.jsonc): DISCORD_CLIENT_ID.  Database binding: DB (D1).
 //
 // /api/auth/discord           start Discord sign-in           /api/auth/discord/callback  finish it
@@ -20,7 +20,7 @@ export async function portal(request, env, url) {
   try {
     if (p.startsWith('/api/bridge/')) return await bridge(request, env, p);
     if (p === '/api/leaderboard') return await leaderboard(env);
-    if (!env.DB || !env.DISCORD_CLIENT_ID || !env.DISCORD_CLIENT_SECRET || !env.SESSION_SECRET)
+    if (!env.DB || !env.DISCORD_CLIENT_ID || !env.DISCORD_CLIENT_SECRET || !(env.SESSION_SECRET || env.SESSION_KEY))
       return json({ error: 'The player portal opens soon.' }, 503);
     if (p === '/api/auth/discord') return start(request, env, url);
     if (p === '/api/auth/discord/callback') return await callback(request, env, url);
@@ -67,14 +67,14 @@ const cookie = (name, value, maxAge) =>
 
 async function makeSession(env, discordId) {
   const body = b64u(enc.encode(JSON.stringify({ d: discordId, e: Date.now() + SESSION_DAYS * 864e5 })));
-  return body + '.' + b64u(await hmac(env.SESSION_SECRET, body));
+  return body + '.' + b64u(await hmac((env.SESSION_SECRET || env.SESSION_KEY), body));
 }
 
 async function session(request, env) {
   const raw = cookies(request).kr_s;
   if (!raw || !raw.includes('.')) return null;
   const [body, sig] = raw.split('.');
-  if (!same(sig, b64u(await hmac(env.SESSION_SECRET, body)))) return null;
+  if (!same(sig, b64u(await hmac((env.SESSION_SECRET || env.SESSION_KEY), body)))) return null;
   try {
     const s = JSON.parse(new TextDecoder().decode(unb64u(body)));
     return s.e > Date.now() ? s.d : null;
