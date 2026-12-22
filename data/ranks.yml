@@ -24,14 +24,14 @@ ranks:
     group: craftsman
     icon: ANVIL
     sell-bonus: 1.02
-    unlocks: ["Clay and sand pit", "Sugarcane stream", "Apiary", "3 homes", "Chest shops and small stalls", "Blacksmith's forge", "+2% sell prices"]
+    unlocks: ["Clay and sand pit", "Sugarcane stream", "Apiary", "3 homes", "Chest shops on your land", "Small stalls", "Blacksmith's forge", "+2% sell prices"]
   merchant:
     display: "<aqua>Merchant"
     price: 9000
     group: merchant
     icon: EMERALD
     sell-bonus: 1.05
-    unlocks: ["Coal mine", "Sheep pasture", "4 homes", "Medium stalls", "Contract board", "+5% sell prices"]
+    unlocks: ["Coal mine", "Sheep pasture", "Melon & pumpkin patch", "4 homes", "Medium stalls", "Contract board", "+5% sell prices"]
   knight:
     display: "<blue>Knight"
     price: 26000
