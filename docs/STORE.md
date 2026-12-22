@@ -14,7 +14,8 @@ Download the official Tebex plugin for Paper, drop it in `plugins/`, restart, th
 | Courtier | Subscription, monthly | $4.99  | `kr vip set {username} courtier`  | `kr vip remove {username}`   |
 | Noble    | Subscription, monthly | $9.99  | `kr vip set {username} noble`     | `kr vip remove {username}`   |
 | Regent   | Subscription, monthly | $19.99 | `kr vip set {username} regent`    | `kr vip remove {username}`   |
-| Royal Feast | One-time           | $2.99  | `kr feast {username}`: a key for the buyer and everyone online | — |
+| Royal Feast | One-time           | $2.99  | `kr feast {username}`: a Wardrobe key for the buyer and everyone online | — |
+| Feast for another crate | One-time | your price | `kr feast {username} <crate>` (common, royal, dragon…) | — |
 
 Use `set`, not `grant`, so moving to a lower tier works. Nothing is needed on renewal.
 Monthly keys and decrees come from `/vip claim` in game, once per month.
