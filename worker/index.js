@@ -22,7 +22,7 @@ function withHeaders(res, path) {
   h.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   h.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   if (/\.(webp|jpg|png|svg|woff2)$/.test(path)) h.set('Cache-Control', 'public, max-age=604800');
-  else if (/\.(css|js)$/.test(path)) h.set('Cache-Control', 'public, max-age=3600');
+  else h.set('Cache-Control', 'no-cache');   // pages, CSS and JS: always check for a newer version
   return new Response(res.body, { status: res.status, headers: h });
 }
 
