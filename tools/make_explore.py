@@ -188,6 +188,24 @@ body += f'''
     </div>
   </section>
 
+  <section class="section" id="law">
+    <div class="wrap">
+      <div class="split">
+        <img class="framed reveal" src="/img/feat-economy-sm.webp" alt="A busy medieval market square" loading="lazy" width="720" height="405">
+        <div class="reveal" style="--d:.08s">
+{head('Law and trade', 'A realm that answers back', 'Prices move, crimes have consequences, and the people choose who runs the kingdom.', center=False)}
+          <ul class="ticks">
+            <li>{CK}<span><b>A living market.</b> Flood it with wheat and wheat gets cheaper for everyone. Each day the crier calls out goods in short supply that pay extra.</span></li>
+            <li>{CK}<span><b>Merchant caravans.</b> Lead a pack mule through the Wild to a trading post for a fat profit. Everyone hears you leave, and bandits can take the lot.</span></li>
+            <li>{CK}<span><b>Crime and justice.</b> Spawn is safe. In the Wild, murder and caravan raids make you wanted: the Crown puts a bounty on your head, and the town guards will drag you to the cells.</span></li>
+            <li>{CK}<span><b>The Steward of the Realm.</b> An elected player sets the market tax and issues decrees, and can be recalled if they rule badly. Elections open as the realm grows.</span></li>
+          </ul>
+          <p class="cmds"><code>/caravan</code><code>/wanted</code><code>/market</code><code>/steward</code></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 {JOIN}'''
 
 page('explore', 'Explore the realm', 'Everything in Kings Reach: the town and its people, eighteen work areas, land claims in the Wild, the Royal Market, the Shattered Charter story, arenas, runes and events.', body)
