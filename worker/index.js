@@ -75,7 +75,8 @@ async function ping(host, port, timeoutMs) {
 // ---------- store ----------
 // Set TEBEX_TOKEN (the webstore's public token) and each package's ident in wrangler.jsonc vars.
 // The token is public by design; no secret is needed to create a basket.
-const ITEMS = { courtier: 'PKG_COURTIER', noble: 'PKG_NOBLE', regent: 'PKG_REGENT', feast: 'PKG_FEAST' };
+const ITEMS = { courtier: 'PKG_COURTIER', noble: 'PKG_NOBLE', regent: 'PKG_REGENT',
+  feast_wardrobe: 'PKG_FEAST_WARDROBE', feast_common: 'PKG_FEAST_COMMON', feast_royal: 'PKG_FEAST_ROYAL', feast_dragon: 'PKG_FEAST_DRAGON' };
 const TEBEX = 'https://headless.tebex.io/api';
 
 async function checkout(request, env, url) {

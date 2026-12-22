@@ -1,0 +1,85 @@
+# Crates. Put a chest (or any block) in the market square, look at it and run /kr crate set <id>.
+# Right-click with a key to open, left-click to see the prizes and their chances.
+# Keys live on the player's account: /keys to check. Staff: /kr key give <player> <crate> <amount>
+# (a vote plugin can run that command as a vote reward).
+# Each prize: name, icon, weight (higher = more common) and rewards: crowns, xp, items, keys, title, commands.
+# Prizes at 5% or rarer are announced to the whole server.
+
+crates:
+  common:
+    display: "<#c8a165>Wooden Crate"
+    prizes:
+      - {name: "<gold>150 Crowns", icon: GOLD_NUGGET, weight: 20, crowns: 150}
+      - {name: "<gold>400 Crowns", icon: GOLD_INGOT, weight: 10, crowns: 400}
+      - {name: "<white>64 Oak Logs", icon: OAK_LOG, weight: 10, items: ["OAK_LOG:64"]}
+      - {name: "<white>16 Iron Ingots", icon: IRON_INGOT, weight: 10, items: ["IRON_INGOT:16"]}
+      - {name: "<white>32 Cooked Beef", icon: COOKED_BEEF, weight: 10, items: ["COOKED_BEEF:32"]}
+      - {name: "<white>64 Stone Bricks", icon: STONE_BRICKS, weight: 8, items: ["STONE_BRICKS:64"]}
+      - {name: "<white>32 Torches", icon: TORCH, weight: 8, items: ["TORCH:32"]}
+      - {name: "<white>32 Coal", icon: COAL, weight: 8, items: ["COAL:32"]}
+      - {name: "<white>32 Bone Meal", icon: BONE_MEAL, weight: 8, items: ["BONE_MEAL:32"]}
+      - {name: "<white>Iron Pickaxe", icon: IRON_PICKAXE, weight: 7, items: ["IRON_PICKAXE:1"]}
+      - {name: "<white>16 Glass", icon: GLASS, weight: 7, items: ["GLASS:16"]}
+      - {name: "<white>4 Golden Carrots", icon: GOLDEN_CARROT, weight: 7, items: ["GOLDEN_CARROT:4"]}
+      - {name: "<white>Water Bucket", icon: WATER_BUCKET, weight: 7, items: ["WATER_BUCKET:1"]}
+      - {name: "<aqua>Royal Chest key", icon: TRIPWIRE_HOOK, weight: 4, keys: {royal: 1}}
+      - {name: "<aqua>Name Tag", icon: NAME_TAG, weight: 3, items: ["NAME_TAG:1"]}
+      - {name: "<aqua>2 Diamonds", icon: DIAMOND, weight: 2, items: ["DIAMOND:2"]}
+
+  royal:
+    display: "<gold>Royal Chest"
+    prizes:
+      - {name: "<gold>1,500 Crowns", icon: GOLD_INGOT, weight: 24, crowns: 1500}
+      - {name: "<aqua>4 Diamonds", icon: DIAMOND, weight: 12, items: ["DIAMOND:4"]}
+      - {name: "<gold>4,000 Crowns", icon: GOLD_BLOCK, weight: 10, crowns: 4000}
+      - {name: "<white>Diamond Pickaxe", icon: DIAMOND_PICKAXE, weight: 9, items: ["DIAMOND_PICKAXE:1"]}
+      - {name: "<white>16 Gold Ingots", icon: GOLD_INGOT, weight: 9, items: ["GOLD_INGOT:16"]}
+      - {name: "<white>16 Obsidian", icon: OBSIDIAN, weight: 8, items: ["OBSIDIAN:16"]}
+      - {name: "<white>32 Bottles o' Enchanting", icon: EXPERIENCE_BOTTLE, weight: 8, items: ["EXPERIENCE_BOTTLE:32"]}
+      - {name: "<white>8 Golden Apples", icon: GOLDEN_APPLE, weight: 7, items: ["GOLDEN_APPLE:8"]}
+      - {name: "<white>15 Bookshelves", icon: BOOKSHELF, weight: 7, items: ["BOOKSHELF:15"]}
+      - {name: "<white>Anvil", icon: ANVIL, weight: 7, items: ["ANVIL:1"]}
+      - {name: "<white>8 Hoppers", icon: HOPPER, weight: 7, items: ["HOPPER:8"]}
+      - {name: "<white>16 Ender Pearls", icon: ENDER_PEARL, weight: 6, items: ["ENDER_PEARL:16"]}
+      - {name: "<light_purple>Rune of Prospector II", icon: PAPER, weight: 6, commands: ["kr rune give %player% prospector 2"]}
+      - {name: "<light_purple>Dragon Hoard key", icon: TRIPWIRE_HOOK, weight: 4, keys: {dragon: 1}}
+      - {name: "<light_purple>Shulker Box", icon: SHULKER_BOX, weight: 3, items: ["SHULKER_BOX:1"]}
+      - {name: "<light_purple>Soulfire Trail", icon: SOUL_LANTERN, weight: 3, commands: ["kr cosmetic give %player% trail:souls"]}
+      - {name: "<light_purple>Enchanted Golden Apple", icon: ENCHANTED_GOLDEN_APPLE, weight: 2, items: ["ENCHANTED_GOLDEN_APPLE:1"]}
+
+  dragon:
+    display: "<dark_purple>Dragon Hoard"
+    prizes:
+      - {name: "<gold>10,000 Crowns", icon: GOLD_BLOCK, weight: 24, crowns: 10000}
+      - {name: "<aqua>16 Diamonds", icon: DIAMOND_BLOCK, weight: 15, items: ["DIAMOND:16"]}
+      - {name: "<white>Netherite Ingot", icon: NETHERITE_INGOT, weight: 12, items: ["NETHERITE_INGOT:1"]}
+      - {name: "<gold>25,000 Crowns", icon: GOLD_BLOCK, weight: 8, crowns: 25000}
+      - {name: "<white>3 Enchanted Golden Apples", icon: ENCHANTED_GOLDEN_APPLE, weight: 8, items: ["ENCHANTED_GOLDEN_APPLE:3"]}
+      - {name: "<white>64 Bottles o' Enchanting", icon: EXPERIENCE_BOTTLE, weight: 8, items: ["EXPERIENCE_BOTTLE:64"]}
+      - {name: "<white>2 Shulker Boxes", icon: SHULKER_BOX, weight: 7, items: ["SHULKER_BOX:2"]}
+      - {name: "<white>2 Totems of Undying", icon: TOTEM_OF_UNDYING, weight: 6, items: ["TOTEM_OF_UNDYING:2"]}
+      - {name: "<light_purple>Beacon", icon: BEACON, weight: 5, items: ["BEACON:1"]}
+      - {name: "<light_purple>Netherite Upgrade Template", icon: NETHERITE_UPGRADE_SMITHING_TEMPLATE, weight: 5, items: ["NETHERITE_UPGRADE_SMITHING_TEMPLATE:1"]}
+      - {name: "<white>Elytra", icon: ELYTRA, weight: 4, items: ["ELYTRA:1"]}
+      - {name: "<light_purple>Trident", icon: TRIDENT, weight: 4, items: ["TRIDENT:1"]}
+      - {name: "<light_purple>Title: Dragonslayer", icon: NAME_TAG, weight: 4, title: "Dragonslayer"}
+      - {name: "<light_purple>Starlight Trail", icon: END_ROD, weight: 4, commands: ["kr cosmetic give %player% trail:stars"]}
+      - {name: "<light_purple>Rune of Soulbound", icon: ECHO_SHARD, weight: 4, commands: ["kr rune give %player% soulbound 1"]}
+      - {name: "<dark_purple>Dragon Egg", icon: DRAGON_EGG, weight: 1, items: ["DRAGON_EGG:1"]}
+
+  # VIP: Wardrobe keys come with the monthly VIP perks (/vip claim). Cosmetics only.
+  # "cosmetic:" gives a trail or title; if they already own it, the key is handed back.
+  wardrobe:
+    display: "<light_purple>Royal Wardrobe"
+    prizes:
+      - {name: "<light_purple>Moonlit Path trail", icon: GLOW_BERRIES, weight: 14, cosmetic: "trail:moonlit"}
+      - {name: "<light_purple>Honeyed Steps trail", icon: HONEYCOMB, weight: 14, cosmetic: "trail:honeyed"}
+      - {name: "<light_purple>Title: the Highborn", icon: NAME_TAG, weight: 14, cosmetic: "title:highborn"}
+      - {name: "<light_purple>Title: Gilded Tongue", icon: NAME_TAG, weight: 10, cosmetic: "title:gilded_tongue"}
+      - {name: "<light_purple>Title: of the Silver Court", icon: NAME_TAG, weight: 10, cosmetic: "title:silver_court"}
+      - {name: "<light_purple>Tidewater trail", icon: NAUTILUS_SHELL, weight: 8, cosmetic: "trail:tidewater"}
+      - {name: "<light_purple>Storm Crown trail", icon: LIGHTNING_ROD, weight: 6, cosmetic: "trail:storm"}
+      - {name: "<light_purple>Title: of Royal Blood", icon: NAME_TAG, weight: 5, cosmetic: "title:royal_blood"}
+      - {name: "<light_purple>Wraithwalk trail", icon: SCULK, weight: 4, cosmetic: "trail:wraith"}
+      - {name: "<gold>Gilded Halo trail", icon: TOTEM_OF_UNDYING, weight: 3, cosmetic: "trail:gilded"}
+      - {name: "<white>Decorator's bundle", icon: FLOWER_POT, weight: 12, items: ["FLOWER_POT:8", "CANDLE:16", "LANTERN:8", "PAINTING:4", "ITEM_FRAME:8"]}

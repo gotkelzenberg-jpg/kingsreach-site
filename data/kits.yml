@@ -1,0 +1,140 @@
+# Kits (/kits). Everyone can claim the daily, weekly and monthly kits. Special kits are won from crates
+# and kept for good, then claimed again every "cooldown".
+#
+#   cooldown: daily | weekly | monthly   (resets at midnight, on Monday, and on the 1st)
+#   rank:     lowest rank that may claim it (optional)
+#   special:  true = must be unlocked first (a crate prize with  kit: <id>), or /kr kit unlock <player> <id>
+#   items:    MATERIAL:amount  or  MATERIAL:amount:Display name  or  MATERIAL:1:Display name|enchant=level,enchant=level
+#   also crowns, xp and keys {crate: n}, like quest rewards. Items that don't fit go to the Royal Post.
+# Edit and /kr reload.
+
+kits:
+  daily:
+    name: "<#e0b040>Daily Rations"
+    icon: BREAD
+    cooldown: daily
+    slot: 11
+    crowns: 50
+    items: ["BREAD:16", "COOKED_BEEF:8", "TORCH:16"]
+
+  weekly:
+    name: "<#e0b040>Weekly Provisions"
+    icon: BARREL
+    cooldown: weekly
+    slot: 13
+    crowns: 250
+    items:
+      - "IRON_PICKAXE:1:<#c8a165>Quarryman's Pick|efficiency=1"
+      - "IRON_AXE:1:<#c8a165>Woodward's Hatchet|efficiency=1"
+      - "COOKED_BEEF:32"
+      - "TORCH:32"
+    keys: {common: 1}
+
+  monthly:
+    name: "<gold>Royal Tribute"
+    icon: GOLD_BLOCK
+    cooldown: monthly
+    slot: 15
+    crowns: 1000
+    items:
+      - "DIAMOND_PICKAXE:1:<aqua>Crownforged Pick|efficiency=2,unbreaking=1"
+      - "GOLDEN_CARROT:16"
+      - "EXPERIENCE_BOTTLE:16"
+    keys: {royal: 1}
+
+  # ---------------------------------------------------- special kits: won from crates, kept for good
+  delver:
+    name: "<gray>Delver's Kit"
+    icon: IRON_PICKAXE
+    cooldown: weekly
+    special: true
+    items:
+      - "IRON_PICKAXE:1:<gray>Brann's Delving Pick|efficiency=2,unbreaking=1"
+      - "IRON_SHOVEL:1:<gray>Tunneller's Spade|efficiency=2"
+      - "TORCH:64"
+      - "COOKED_PORKCHOP:16"
+
+  harvest:
+    name: "<#9acd32>Harvest Kit"
+    icon: IRON_HOE
+    cooldown: weekly
+    special: true
+    items:
+      - "IRON_HOE:1:<#9acd32>Old Maren's Sickle|efficiency=2,unbreaking=1"
+      - "WHEAT_SEEDS:32"
+      - "CARROT:16"
+      - "POTATO:16"
+      - "BONE_MEAL:32"
+
+  woodsman:
+    name: "<#a0703c>Woodsman's Kit"
+    icon: IRON_AXE
+    cooldown: weekly
+    special: true
+    items:
+      - "IRON_AXE:1:<#a0703c>Wenna's Felling Axe|efficiency=2,unbreaking=1"
+      - "OAK_SAPLING:16"
+      - "SPRUCE_SAPLING:16"
+      - "APPLE:8"
+
+  angler:
+    name: "<#4fa3d1>Angler's Kit"
+    icon: FISHING_ROD
+    cooldown: weekly
+    special: true
+    items:
+      - "FISHING_ROD:1:<#4fa3d1>Tobin's Lucky Rod|lure=2,luck_of_the_sea=1"
+      - "COOKED_COD:16"
+      - "BUCKET:1"
+
+  huntsman:
+    name: "<#6b8e23>Huntsman's Kit"
+    icon: BOW
+    cooldown: weekly
+    special: true
+    items:
+      - "BOW:1:<#6b8e23>Huntsman's Longbow|power=1,unbreaking=1"
+      - "ARROW:48"
+      - "LEAD:2"
+      - "COOKED_BEEF:16"
+
+  mason:
+    name: "<#b0a090>Mason's Kit"
+    icon: STONE_BRICKS
+    cooldown: weekly
+    special: true
+    items:
+      - "IRON_SHOVEL:1:<#b0a090>Mason's Trowel|efficiency=2"
+      - "STONE_BRICKS:64"
+      - "OAK_PLANKS:64"
+      - "GLASS:32"
+      - "LANTERN:8"
+
+  squire:
+    name: "<#c0c0c0>Squire's Kit"
+    icon: IRON_SWORD
+    cooldown: weekly
+    rank: knight
+    special: true
+    items:
+      - "IRON_SWORD:1:<#c0c0c0>Squire's Blade|sharpness=1"
+      - "SHIELD:1:<#c0c0c0>Squire's Shield"
+      - "IRON_HELMET:1"
+      - "IRON_CHESTPLATE:1"
+      - "GOLDEN_APPLE:2"
+
+# Special kits as crate prizes. Added to the crates below each time crates load.
+# weight works like the crate's other prizes (higher = more common).
+crate-prizes:
+  common:
+    - {name: "<gold>Delver's Kit (keep forever)", icon: IRON_PICKAXE, weight: 2, kit: delver}
+    - {name: "<gold>Harvest Kit (keep forever)", icon: IRON_HOE, weight: 2, kit: harvest}
+    - {name: "<gold>Woodsman's Kit (keep forever)", icon: IRON_AXE, weight: 2, kit: woodsman}
+    - {name: "<gold>Angler's Kit (keep forever)", icon: FISHING_ROD, weight: 2, kit: angler}
+  royal:
+    - {name: "<gold>Huntsman's Kit (keep forever)", icon: BOW, weight: 3, kit: huntsman}
+    - {name: "<gold>Mason's Kit (keep forever)", icon: STONE_BRICKS, weight: 3, kit: mason}
+    - {name: "<gold>Squire's Kit (keep forever)", icon: IRON_SWORD, weight: 3, kit: squire}
+    - {name: "<gold>Delver's Kit (keep forever)", icon: IRON_PICKAXE, weight: 2, kit: delver}
+  dragon:
+    - {name: "<gold>Squire's Kit (keep forever)", icon: IRON_SWORD, weight: 4, kit: squire}

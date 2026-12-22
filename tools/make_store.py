@@ -53,6 +53,27 @@ faq = [
  ('Who handles payment?', 'Tebex, a payment platform used by thousands of game servers. Kings Reach never sees your card details. Questions about a charge go to Tebex support, linked on your receipt.'),
  ('Is this store run by Mojang?', 'No. Kings Reach is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.'),
 ]
+import yaml
+crates = yaml.safe_load(open(root / 'data/crates.yml'))['crates']
+extra = yaml.safe_load(open(root / 'data/kits.yml')).get('crate-prizes', {})
+def plain(t): return re.sub(r'<[^>]+>', '', t)
+FEASTS = [
+ ('wardrobe', 'Wardrobe Feast', '2.99', 'Cosmetics only: trails, titles and banners.', 'wardrobe'),
+ ('common',   'Common Feast',   '1.99', 'Building blocks, food, tools and a chance at a Royal key.', 'common'),
+ ('royal',    'Royal Feast',    '4.99', 'Crowns, diamonds, runes and permanent kits.', 'royal'),
+ ('dragon',   'Dragon Feast',   '9.99', 'The rarest hoard: big Crown purses, netherite and more.', 'dragon'),
+]
+def odds(cid):
+    prizes = list(crates[cid]['prizes']) + list(extra.get(cid, []))
+    tot = sum(p['weight'] for p in prizes)
+    rows = sorted(prizes, key=lambda p: -p['weight'])
+    return ''.join(f'<li><span>{plain(p["name"])}</span><b>{p["weight"] * 100 / tot:.1f}%</b></li>' for p in rows)
+feasts = '\n        '.join(
+    f'''<label class="fz fz-{cid} reveal" style="--d:{i * .06:.2f}s"><input type="radio" name="feast" value="feast_{cid}" data-label="{name}" data-price="{price}"{' checked' if i == 0 else ''}>
+          <span class="fz-top"><b>{name}</b><span class="fz-price">${price}</span></span>
+          <span class="fz-text">{blurb}</span>
+          <details class="fz-odds"><summary>Prizes and odds</summary><ul>{odds(cid)}</ul></details></label>'''
+    for i, (cid, name, price, blurb, _) in enumerate(FEASTS))
 faqh = '\n'.join(f'<details class="qa reveal"><summary>{q}</summary><p>{a}</p></details>' for q, a in faq)
 head = home.split('<body>')[0]
 head = re.sub(r'<title>.*?</title>', '<title>Store · Kings Reach</title>', head)
@@ -116,18 +137,22 @@ page = f'''{head}<body class="page-store">
         <img src="/img/community-tavern.webp" alt="Players raising mugs around a table in a lantern-lit tavern" loading="lazy" width="1344" height="756">
         <div class="feast-body">
           <span class="eyebrow">A gift to the realm</span>
-          <h2>Throw a Royal Feast</h2>
-          <p>Treat the whole realm. Buy a key and <b>every player in the realm gets one too</b>, you included. Anyone offline finds theirs waiting in the Royal Post, and the whole server hears whose table they are eating at.</p>
+          <h2>Throw a Feast for the Realm</h2>
+          <p>Pick a crate. You get a key, and <b>so does every player in the realm</b>. Anyone offline finds theirs waiting in the Royal Post, and the whole server hears whose table they are eating at.</p>
           <ul>
             <li>{CK}<span>A key for you and every registered player</span></li>
-            <li>{CK}<span>Offline players get theirs by Royal Post</span></li>
             <li>{CK}<span>Your name announced in game and on Discord</span></li>
             <li>{CK}<span>The permanent <b>Feastgiver</b> title for you</span></li>
           </ul>
-          <div class="vip-foot"><button class="btn btn-gold buy" type="button" data-buy="feast">Throw a feast · $2.99</button><span class="note">One-time purchase</span></div>
-          <p class="fine">Every player gets the same key at the same moment, so a feast lifts the whole realm together.</p>
         </div>
       </article>
+      <fieldset class="feasts" aria-label="Choose a feast">
+        {feasts}
+      </fieldset>
+      <div class="feast-buy reveal">
+        <button class="btn btn-gold buy" type="button" data-buy="feast_wardrobe" data-feast-buy>Throw a Wardrobe Feast · $2.99</button>
+        <span class="note">One-time purchase. Every player gets the same key at the same moment.</span>
+      </div>
     </div>
   </section>
 

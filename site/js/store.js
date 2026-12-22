@@ -40,6 +40,14 @@
     btn.disabled = false; btn.textContent = label;
   }));
 
+  // feast picker: the buy button follows the chosen crate
+  const fb = $('[data-feast-buy]');
+  $$('input[name="feast"]').forEach(r => r.addEventListener('change', () => {
+    if (!r.checked || !fb) return;
+    fb.dataset.buy = r.value; fb.textContent = `Throw a ${r.dataset.label} · $${r.dataset.price}`;
+  }));
+  $$('.fz-odds summary').forEach(sm => sm.addEventListener('click', e => e.stopPropagation()));
+
   const q = new URLSearchParams(location.search);
   if (q.get('thanks') !== null) say('Thank you! Your purchase will arrive in game shortly.');
 })();
