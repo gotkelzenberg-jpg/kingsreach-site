@@ -207,11 +207,31 @@ async function unlink(request, env) {
   return json({ ok: true });
 }
 
+// Each board: the column ranked, then tie-breakers. Only whitelisted SQL goes in here.
+const BOARDS = {
+  wealth: 'balance DESC',
+  rank:   'prestige DESC, rank_index DESC, balance DESC',
+  quests: 'quests DESC, balance DESC',
+  story:  'prestige DESC, story DESC, quests DESC',
+  bosses: 'bosses DESC, prestige DESC',
+  votes:  'votes DESC, streak DESC',
+  streak: 'streak DESC, votes DESC',
+};
+
 async function leaderboard(env) {
-  if (!env.DB) return json({ wealth: [], ranks: [] });
-  const wealth = await env.DB.prepare('SELECT name, uuid, balance, rank_name, prestige FROM players ORDER BY balance DESC LIMIT 10').all();
-  const ranks = await env.DB.prepare('SELECT name, uuid, rank_name, rank_index, prestige FROM players ORDER BY prestige DESC, rank_index DESC, balance DESC LIMIT 10').all();
-  return json({ wealth: wealth.results, ranks: ranks.results }, 200, { 'Cache-Control': 'public, max-age=120' });
+  const empty = { boards: Object.fromEntries(Object.keys(BOARDS).map((k) => [k, []])), players: 0, updated: 0 };
+  if (!env.DB) return json(empty);
+  const cols = 'name, uuid, balance, rank_name, rank_index, prestige, vip, title, quests, story, bosses, votes, streak';
+  const keys = Object.keys(BOARDS);
+  const res = await env.DB.batch([
+    ...keys.map((k) => env.DB.prepare(`SELECT ${cols} FROM players WHERE name <> '' ORDER BY ${BOARDS[k]}, name LIMIT 25`)),
+    env.DB.prepare("SELECT COUNT(*) AS n, MAX(updated) AS u FROM players WHERE name <> ''"),
+  ]);
+  const boards = Object.fromEntries(keys.map((k, i) => [k, res[i].results]));
+  const meta = res[keys.length].results[0] || {};
+  // Old clients read wealth/ranks at the top level.
+  return json({ boards, players: meta.n || 0, updated: meta.u || 0, wealth: boards.wealth.slice(0, 10), ranks: boards.rank.slice(0, 10) },
+    200, { 'Cache-Control': 'public, max-age=60' });
 }
 
 // ---------------------------------------------------------------- game server bridge
