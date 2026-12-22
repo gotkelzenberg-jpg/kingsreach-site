@@ -1,4 +1,4 @@
-file-version: 3
+file-version: 4
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -22,6 +22,7 @@ topics:
       - "/tpa | Ask to teleport to a player  ·  /msg to whisper"
       - "/link | Link your account to kingsreach.net"
       - "/rules | The Laws of the Realm"
+      - "/report | Report a player to staff: /report <name> <what happened>"
   claims:
     slot: 21
     icon: GOLDEN_SHOVEL

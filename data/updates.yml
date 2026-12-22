@@ -1,5 +1,13 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Keeping the Realm Fair"
+    date: "2026-12-22"
+    tag: "Server"
+    lead: "Better tools for staff, and an easy way for you to tell them about problems."
+    points:
+      - "/report <player> <what happened> sends a report straight to staff, in game and on Discord. You're told when it's been looked at."
+      - "Clear, consistent punishments: the same offence gets the same response for everyone, starting with a warning for small things."
+      - "Staff now show their role in chat and tab, so you know who to ask for help."
   - title: "The Hollow Crown"
     date: "2026-12-22"
     tag: "Story"
