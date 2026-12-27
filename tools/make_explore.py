@@ -6,16 +6,17 @@ ranks = yaml.safe_load(open(root / 'data/ranks.yml'))['ranks']
 
 AREAS = [  # (rank, area, what you get)
     ('Peasant', 'Stone quarry', 'Stone and cobble'),
-    ('Peasant', 'Wheat terraces', 'Wheat and seeds'),
+    ('Peasant', 'Wheat field', 'Wheat and seeds'),
     ('Peasant', 'Chicken coop & pig pen', 'Eggs, feathers, pork'),
-    ('Farmhand', 'Lumber grove', 'Oak, birch and spruce'),
-    ('Farmhand', 'Carrot & potato terraces', 'Root crops'),
+    ('Farmhand', 'Lumber grove', 'Oak, spruce, dark oak and jungle'),
+    ('Farmhand', 'Carrot & potato field', 'Root crops'),
     ('Farmhand', 'Fishing pier', 'Fish, and the odd treasure'),
     ('Craftsman', 'Clay & sand pit', 'Clay and sand'),
     ('Craftsman', 'Sugarcane stream', 'Sugarcane'),
     ('Craftsman', 'Apiary', 'Honey and honeycomb'),
     ('Merchant', 'Coal mine', 'Coal and stone'),
     ('Merchant', 'Sheep pasture', 'Wool and mutton'),
+    ('Merchant', 'Melon & pumpkin patch', 'Melons and pumpkins'),
     ('Knight', 'Iron mine', 'Iron and copper'),
     ('Knight', 'Cattle field', 'Beef and leather'),
     ('Baron', 'Gold mine', 'Gold and iron'),
@@ -28,12 +29,12 @@ area_rows = '\n'.join(f'<tr><td><span class="rk">{r}</span></td><th scope="row">
 
 FOLK = [
     ('Gareth the Crier', 'Market square', 'News of the realm, and your first steps'),
-    ('Market Warden', 'The Royal Market', 'Buys everything you gather'),
+    ('Sir Aldric', 'The Great Hall', 'Captain of the Guard, where your story begins'),
     ('Hilda', 'The forge', 'Repairs and upgrades your tools'),
     ('Guildmistress Ysolde', "Merchants' guild", 'Runs the auction house'),
     ('Magus Thessaly', "Enchanter's Hall", 'Sells runes for your gear'),
     ('Postmaster Quill', 'Royal Post Office', 'Letters and parcels, even offline'),
-    ('Father Osric', 'The chapel', 'Guards the way to the Catacombs'),
+    ('Father Osric', 'The ruined chapel', 'Guards the way to the Catacombs'),
     ('Sheriff Coleman', "Sheriff's office", 'Posts bounties on the Wild'),
     ('Madame Odette', 'The tailor', 'Trails, titles and finery'),
     ('Silas the Dealer', 'The Gambling Den', 'Games of chance, for Crowns'),
@@ -57,9 +58,9 @@ RUNES = [
 runes = ''.join(f'<li><b>{n}</b><span>{d}</span></li>' for n, d in RUNES)
 
 ARENAS = [
-    ('The Catacombs', 'Knight', 'feat-bosses', 'Five waves of the restless dead beneath the chapel.', 'Up to 4 players', '♔ 700 and a Wooden Crate key'),
-    ('The Barrow', 'Baron', 'lost', 'Six waves in the barrow-king’s tomb: strays, wither skeletons, a ravager.', 'Up to 4 players', '♔ 1,000 and a Royal Chest key'),
-    ("Dragon's Keep", "King's Council", 'feat-bosses', 'Fight through blazes and wither skeletons, then face Vorthax’s champion.', 'Up to 5 players', '♔ 3,000 and a Dragon Hoard key'),
+    ('The Catacombs', 'Knight', 'feat-bosses', 'Five waves of the restless dead in the crypt beneath the ruined chapel, south of town.', 'Up to 4 players', '♔ 700 and a Wooden Crate key'),
+    ('The Barrow', 'Baron', 'lost', 'Six waves inside the Barrow King’s burial mound, ringed by standing stones in the south-west: strays, wither skeletons, a ravager.', 'Up to 4 players', '♔ 1,000 and a Royal Chest key'),
+    ("Dragon's Keep", "King's Council", 'feat-bosses', 'A burnt fortress on the island’s highest peak. Fight through blazes and wither skeletons, then face Vorthax’s champion.', 'Up to 5 players', '♔ 3,000 and a Dragon Hoard key'),
 ]
 arenas = '\n'.join(f'''        <article class="feature reveal" style="--d:{i * .06:.2f}s">
           <div class="body"><span class="tag">{rk} and up</span><h3>{n}</h3><p>{d}</p><ul class="mini"><li>{p}</li><li>Finish: {rw}</li></ul></div></article>'''
@@ -87,7 +88,7 @@ body += f'''
     <div class="wrap">
       <div class="split">
         <div class="reveal">
-{head('Work areas', 'Eighteen places to earn', 'Every area refills on its own, so there is always work. New ones open as you rank up.', center=False)}
+{head('Work areas', 'Twenty places to earn', 'Every area refills on its own, so there is always work. New ones open as you rank up, and signposted paths lead to each one from the crossroads by the lake.', center=False)}
           <img class="framed" src="/img/feat-work-sm.webp" alt="A player mining ore in a torch-lit quarry" loading="lazy" width="720" height="405">
         </div>
         <div class="table-wrap reveal" style="--d:.08s">
@@ -122,7 +123,7 @@ body += f'''
 {head('Trade', 'A market that runs on Crowns')}
       <div class="cards4">
         <div class="card reveal"><h3>The Royal Market</h3><p>Sell anything you gather, any time. Higher ranks get better prices, up to +15%.</p><code>/sell all</code></div>
-        <div class="card reveal" style="--d:.05s"><h3>Market stalls</h3><p>Rent a stall in the square by the cathedral: small from Craftsman, medium from Merchant, large from Baron.</p><code>/stall</code></div>
+        <div class="card reveal" style="--d:.05s"><h3>The shop directory</h3><p>Advertise the chest shops on your land, from a Notice at Craftsman to a Royal Herald at Baron, and anyone can browse and jump straight to your shop.</p><code>/shops</code></div>
         <div class="card reveal" style="--d:.1s"><h3>Auction house</h3><p>List items for every player to bid on, run by the Merchants’ guild.</p><code>/ah</code></div>
         <div class="card reveal" style="--d:.15s"><h3>Contracts & bounties</h3><p>Fill delivery contracts from Merchant and hunt bounties from Knight for extra pay.</p><code>/contracts</code></div>
       </div>
@@ -208,4 +209,4 @@ body += f'''
 
 {JOIN}'''
 
-page('explore', 'Explore the realm', 'Everything in Kings Reach: the town and its people, eighteen work areas, land claims in the Wild, the Royal Market, the Shattered Charter story, arenas, runes and events.', body)
+page('explore', 'Explore the realm', 'Everything in Kings Reach: the town and its people, twenty work areas, land claims in the Wild, the Royal Market, the Shattered Charter story, arenas, runes and events.', body)

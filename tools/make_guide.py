@@ -50,7 +50,7 @@ body += f'''
       <ol class="how-steps">
         <li class="reveal"><span class="n">1</span><h3>Take the tour</h3><p>A three-minute walk around spawn that pays your first Crowns and a crate key.</p><code>/tutorial</code></li>
         <li class="reveal" style="--d:.06s"><span class="n">2</span><h3>Meet Sir Aldric</h3><p>Right-click the Captain of the Guard in the Great Hall to start the main story, The Shattered Charter.</p><code>/quests</code></li>
-        <li class="reveal" style="--d:.12s"><span class="n">3</span><h3>Work, sell, rise</h3><p>Harvest the wheat terraces or break stone in the quarry, sell it, and buy Farmhand.</p><code>/rankup</code></li>
+        <li class="reveal" style="--d:.12s"><span class="n">3</span><h3>Work, sell, rise</h3><p>Follow the signposted paths to the wheat field or the quarry, sell what you gather, and buy Farmhand.</p><code>/rankup</code></li>
       </ol>
     </div>
   </section>

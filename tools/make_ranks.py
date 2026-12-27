@@ -7,8 +7,8 @@ ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
 BLURB = {
     'peasant': 'Everyone arrives with empty pockets. Break stone, bring in the wheat and sell your first goods at the Royal Market.',
     'farmhand': 'The forest and the sea open up. Fell timber in the lumber grove, cast a line off the pier and claim more land in the Wild.',
-    'craftsman': 'Set up shop. Rent a stall in the square, open chest shops and have Hilda forge better tools.',
-    'merchant': 'Trade in bulk. Work the coal mine, fill contracts, run a medium stall and lead caravans through the Wild.',
+    'craftsman': 'Set up shop. Open chest shops on your land, advertise them in the shop directory and have Hilda forge better tools.',
+    'merchant': 'Trade in bulk. Work the coal mine, fill contracts, take out Banner adverts for your shop and lead caravans through the Wild.',
     'knight': 'Take up the sword. Raid the Catacombs, hunt wanted criminals for their bounties and ride in the jousts.',
     'baron': 'Gold and glory. Mine gold, follow treasure maps into the resource world and brave the Barrow.',
     'lord': 'The deep mine opens its diamonds, lapis and redstone, and royal treasure maps send you after the richest hoards.',
@@ -49,7 +49,7 @@ body += f'''
 {head('How it works', 'Earn, sell, rise')}
       <ol class="how-steps">
         <li class="reveal"><span class="n">1</span><h3>Work the land</h3><p>Mine, farm, chop and fish in the work areas around spawn. They refill on their own, so there is always more.</p><code>/warp</code></li>
-        <li class="reveal" style="--d:.06s"><span class="n">2</span><h3>Sell for Crowns</h3><p>Sell to the Royal Market, or trade with other players through stalls, chest shops and the auction house.</p><code>/sell all</code></li>
+        <li class="reveal" style="--d:.06s"><span class="n">2</span><h3>Sell for Crowns</h3><p>Sell to the Royal Market, or trade with other players through chest shops, the shop directory and the auction house.</p><code>/sell all</code></li>
         <li class="reveal" style="--d:.12s"><span class="n">3</span><h3>Buy your next rank</h3><p>When your purse is heavy enough, rank up. New areas open at once and the market pays you more.</p><code>/rankup</code></li>
       </ol>
     </div>

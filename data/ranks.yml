@@ -20,7 +20,7 @@ ranks:
     icon: WOODEN_HOE
     sell-bonus: 1.0
     wage: 800
-    unlocks: ["Stone quarry", "Wheat terraces", "Chicken coop and pig pen", "1 home"]
+    unlocks: ["Stone quarry", "Wheat field", "Chicken coop and pig pen", "1 home"]
   farmhand:
     display: "<green>Farmhand"
     price: 1000
@@ -29,7 +29,7 @@ ranks:
     sell-bonus: 1.0
     wage: 1350
     commands: ["acb %player% 400"]
-    unlocks: ["Lumber grove", "Carrot and potato terraces", "Fishing pier", "2 homes", "+400 claim blocks"]
+    unlocks: ["Lumber grove", "Carrot and potato field", "Fishing pier", "2 homes", "+400 claim blocks"]
   craftsman:
     display: "<yellow>Craftsman"
     price: 3500
@@ -38,7 +38,7 @@ ranks:
     sell-bonus: 1.02
     wage: 1900
     commands: ["acb %player% 600"]
-    unlocks: ["Clay and sand pit", "Sugarcane stream", "Apiary", "Blacksmith's forge", "Chest shops on your land", "Small market stalls", "3 homes", "+600 claim blocks", "+2% sell prices"]
+    unlocks: ["Clay and sand pit", "Sugarcane stream", "Apiary", "Blacksmith's forge", "Chest shops on your land", "Shop adverts: Notice", "3 homes", "+600 claim blocks", "+2% sell prices"]
   merchant:
     display: "<aqua>Merchant"
     price: 12000
@@ -47,7 +47,7 @@ ranks:
     sell-bonus: 1.05
     wage: 2450
     commands: ["acb %player% 800"]
-    unlocks: ["Coal mine", "Sheep pasture", "Melon & pumpkin patch", "Contract board", "Medium market stalls", "4 homes", "+800 claim blocks", "+5% sell prices"]
+    unlocks: ["Coal mine", "Sheep pasture", "Melon & pumpkin patch", "Contract board", "Shop adverts: Banner", "4 homes", "+800 claim blocks", "+5% sell prices"]
   knight:
     display: "<blue>Knight"
     price: 38000
@@ -65,7 +65,7 @@ ranks:
     sell-bonus: 1.10
     wage: 5400
     commands: ["acb %player% 1600"]
-    unlocks: ["Gold mine", "Berry vineyard", "Barrow raid", "Large market stalls", "Weathered treasure maps", "/workbench", "6 homes", "+1,600 claim blocks", "+10% sell prices"]
+    unlocks: ["Gold mine", "Berry vineyard", "Barrow raid", "Shop adverts: Royal Herald", "Weathered treasure maps", "/workbench", "6 homes", "+1,600 claim blocks", "+10% sell prices"]
   lord:
     display: "<red>Lord"
     price: 360000
