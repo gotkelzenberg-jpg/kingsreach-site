@@ -1,4 +1,4 @@
-file-version: 4
+file-version: 6
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -11,7 +11,7 @@ topics:
     lines:
       - "/tutorial | A 3-minute tour of spawn (♔250 the first time)"
       - "/spawn | Back to spawn"
-      - "/warp | Market, farms, quarry, pier, guild, tourney"
+      - "/warp | The travel menu: town, every work area and the dungeons  ·  /warp <place> to go straight there"
       - "/sethome | Set a home  ·  /home  ·  /homes"
       - "/sell hand | Sell what you hold  ·  /sell all"
       - "/market | Buy from the Royal Market"
