@@ -1,4 +1,4 @@
-file-version: 6
+file-version: 7
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -22,7 +22,8 @@ topics:
       - "/tpa | Ask to teleport to a player  ·  /msg to whisper"
       - "/link | Link your account to kingsreach.net"
       - "/rules | The Laws of the Realm"
-      - "/report | Report a player to staff: /report <name> <what happened>"
+      - "/report | Report a player or a bug to staff"
+      - "/quest find <name> | Directions to any townsperson (or click a name in a quest)"
   claims:
     slot: 21
     icon: GOLDEN_SHOVEL
@@ -78,7 +79,8 @@ topics:
     lines:
       - "Work the farms, forest and mines at spawn, then sell what you gather."
       - "/sell hand | Sell what you hold  ·  /sell all  ·  /worth to check a price"
-      - "/market | Buy from the Royal Market, including the new Nether tab"
+      - "/market | Buy from the Royal Market, including the Florist tab"
+      - "Sundays 9 am to 9 pm Central: the farmers market. Food is on sale, a few goods sell for more, and Sunday Specials open."
       - "/contracts | Fill the guild's big orders for extra pay (Merchant+)"
       - "/forge | Sell crafted tools and armour to Hilda (Craftsman+)"
       - "/ah | Auction your goods to other players"
@@ -106,7 +108,8 @@ topics:
     icon: GOLDEN_HELMET
     name: "<gold>Kits, cosmetics and more"
     lines:
-      - "/kits | Free daily, weekly and monthly kits"
+      - "/kits | Free daily, weekly and monthly kits, plus a daily kit for your rank"
+      - "/furniture | Chairs, beds, stoves and cupboards from Tomas the Carpenter (Merchant+)"
       - "/cosmetics | Trails and titles to show off"
       - "/runes | Custom enchant runes from the Runesmith"
       - "/pwarp | Visit player warps, or make your own (Craftsman+)"

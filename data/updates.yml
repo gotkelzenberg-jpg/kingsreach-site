@@ -1,5 +1,30 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Market Day and the Carpenter"
+    date: "2026-12-28"
+    tag: "Major update"
+    lead: "A Sunday farmers market, furniture for your home, and a florist in the square."
+    points:
+      - "Every Sunday from 9 am to 9 pm Central, the farmers bring their stalls to the market square. Food is 20% off, a few goods sell for more each week, and the Sunday Specials tab opens with cakes, stews, name tags and saddles."
+      - "Tomas the Carpenter sells forty pieces of furniture for Merchants and up, in every wood and colour: chairs and sofas you can sit on, beds you can sleep in, a stove that cooks, and cupboards, dressers and wardrobes that store your things."
+      - "Posy the Florist sells flowers, azaleas, moss and lily pads, and buys back what you pick in the Wild."
+  - title: "Kits for Every Rank"
+    date: "2026-12-28"
+    tag: "Rewards"
+    lead: "A free kit every day that gets better as you climb."
+    points:
+      - "Open /kits and choose Rank kits: from the Peasant's Bundle to the Council Regalia, each rank has its own daily kit of tools and food."
+      - "After a prestige you start again from the Peasant's Bundle, and each kit unlocks as you rank up."
+      - "New players get a better starter kit, with a full set of stone tools and seeds for the wheat field."
+  - title: "Finding Your Way"
+    date: "2026-12-28"
+    tag: "Quality of life"
+    lead: "Never wonder who a quest is talking about again."
+    points:
+      - "Names in quest messages are underlined: hover to see who they are, click for directions. Or type /quest find and a name."
+      - "The travel menu now has a tab for each part of the realm, and a new stop at the Throne Room."
+      - "/report now asks whether you're reporting a player or a bug, and sends bug reports with the spot you were standing."
+      - "Copper can be sold at the market, pen animals are protected by rank, and the Apiary's bees stay where you can see them."
   - title: "A New Kings Reach"
     date: "2026-12-27"
     tag: "Major update"

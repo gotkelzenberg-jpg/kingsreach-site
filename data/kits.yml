@@ -1,7 +1,10 @@
+file-version: 3
 # Kits (/kits). Everyone can claim the daily, weekly and monthly kits. Special kits are won from crates
 # and kept for good, then claimed again every "cooldown".
 #
-#   cooldown: daily | weekly | monthly   (resets at midnight, on Monday, and on the 1st)
+#   cooldown: once | daily | weekly | monthly   (once = never again; resets at midnight, on Monday, and on the 1st)
+#   rank-kit: true = one per rank, shown under Rank kits. A player claims only the kit of their own rank
+#             (the best one at or below it). After a prestige they're back to Peasant, so higher kits lock again.
 #   rank:     lowest rank that may claim it (optional)
 #   special:  true = must be unlocked first (a crate prize with  kit: <id>), or /kr kit unlock <player> <id>
 #   items:    MATERIAL:amount  or  MATERIAL:amount:Display name  or  MATERIAL:1:Display name|enchant=level,enchant=level
@@ -9,20 +12,29 @@
 # Edit and /kr reload.
 
 kits:
+  # Given once on a player's first join (and shown in /kits).
+  starter:
+    name: "<#e0b040>Starter Kit"
+    icon: CHEST
+    cooldown: once
+    slot: 10
+    crowns: 100
+    items: ["STONE_PICKAXE:1", "STONE_AXE:1", "STONE_HOE:1", "STONE_SHOVEL:1", "STONE_SWORD:1", "BREAD:16", "WHEAT_SEEDS:16"]
+
   daily:
     name: "<#e0b040>Daily Rations"
     icon: BREAD
     cooldown: daily
-    slot: 11
-    crowns: 50
+    slot: 12
+    crowns: "5m"
     items: ["BREAD:16", "COOKED_BEEF:8", "TORCH:16"]
 
   weekly:
     name: "<#e0b040>Weekly Provisions"
     icon: BARREL
     cooldown: weekly
-    slot: 13
-    crowns: 250
+    slot: 14
+    crowns: "30m"
     items:
       - "IRON_PICKAXE:1:<#c8a165>Quarryman's Pick|efficiency=1"
       - "IRON_AXE:1:<#c8a165>Woodward's Hatchet|efficiency=1"
@@ -34,13 +46,103 @@ kits:
     name: "<gold>Royal Tribute"
     icon: GOLD_BLOCK
     cooldown: monthly
-    slot: 15
-    crowns: 1000
+    slot: 16
+    crowns: "2h"
     items:
       - "DIAMOND_PICKAXE:1:<aqua>Crownforged Pick|efficiency=2,unbreaking=1"
       - "GOLDEN_CARROT:16"
       - "EXPERIENCE_BOTTLE:16"
     keys: {royal: 1}
+
+  # ---------------------------------------------------- rank kits: daily, no Crowns, better each rank
+  rank_peasant:
+    name: "<gray>Peasant's Bundle"
+    icon: STONE_HOE
+    cooldown: daily
+    rank: peasant
+    rank-kit: true
+    items: ["STONE_PICKAXE:1", "STONE_HOE:1", "BREAD:8"]
+
+  rank_farmhand:
+    name: "<green>Farmhand's Satchel"
+    icon: IRON_HOE
+    cooldown: daily
+    rank: farmhand
+    rank-kit: true
+    items: ["IRON_HOE:1", "STONE_AXE:1", "FISHING_ROD:1", "BAKED_POTATO:12"]
+
+  rank_craftsman:
+    name: "<yellow>Craftsman's Toolroll"
+    icon: IRON_SHOVEL
+    cooldown: daily
+    rank: craftsman
+    rank-kit: true
+    items: ["IRON_PICKAXE:1", "IRON_SHOVEL:1", "SHEARS:1", "BREAD:16"]
+
+  rank_merchant:
+    name: "<aqua>Merchant's Pack"
+    icon: IRON_AXE
+    cooldown: daily
+    rank: merchant
+    rank-kit: true
+    items:
+      - "IRON_PICKAXE:1:<aqua>Merchant's Pick|efficiency=1"
+      - "IRON_AXE:1:<aqua>Merchant's Axe|efficiency=1"
+      - "SHEARS:1"
+      - "COOKED_BEEF:12"
+
+  rank_knight:
+    name: "<blue>Knight's Provisions"
+    icon: IRON_SWORD
+    cooldown: daily
+    rank: knight
+    rank-kit: true
+    items:
+      - "IRON_SWORD:1:<blue>Knight's Blade|sharpness=1"
+      - "IRON_PICKAXE:1:<blue>Knight's Pick|efficiency=2"
+      - "SHIELD:1"
+      - "COOKED_BEEF:16"
+      - "GOLDEN_APPLE:1"
+
+  rank_baron:
+    name: "<light_purple>Baron's Chest"
+    icon: DIAMOND_PICKAXE
+    cooldown: daily
+    rank: baron
+    rank-kit: true
+    items:
+      - "DIAMOND_PICKAXE:1:<light_purple>Baron's Pick|efficiency=1"
+      - "IRON_AXE:1:<light_purple>Baron's Axe|efficiency=2"
+      - "BOW:1:<light_purple>Baron's Bow|power=1"
+      - "ARROW:32"
+      - "COOKED_BEEF:24"
+
+  rank_lord:
+    name: "<red>Lord's Coffer"
+    icon: DIAMOND_SWORD
+    cooldown: daily
+    rank: lord
+    rank-kit: true
+    items:
+      - "DIAMOND_PICKAXE:1:<red>Lord's Pick|efficiency=2,unbreaking=1"
+      - "DIAMOND_AXE:1:<red>Lord's Axe|efficiency=1"
+      - "DIAMOND_SWORD:1:<red>Lord's Blade|sharpness=1"
+      - "GOLDEN_CARROT:16"
+      - "GOLDEN_APPLE:2"
+
+  rank_kings_council:
+    name: "<gold>Council Regalia"
+    icon: GOLDEN_HELMET
+    cooldown: daily
+    rank: kings_council
+    rank-kit: true
+    items:
+      - "DIAMOND_PICKAXE:1:<gold>Councillor's Pick|efficiency=3,unbreaking=2"
+      - "DIAMOND_AXE:1:<gold>Councillor's Axe|efficiency=2,unbreaking=1"
+      - "DIAMOND_SWORD:1:<gold>Councillor's Blade|sharpness=2"
+      - "GOLDEN_CARROT:32"
+      - "GOLDEN_APPLE:3"
+      - "EXPERIENCE_BOTTLE:8"
 
   # ---------------------------------------------------- special kits: won from crates, kept for good
   delver:
