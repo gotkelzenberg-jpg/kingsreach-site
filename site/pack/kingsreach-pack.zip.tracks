@@ -1,6 +1,12 @@
 # zone sound seconds
+boss kingsreach:music.boss_1 120
+castle kingsreach:music.castle_1 103
+castle kingsreach:music.castle_2 225
 chapel kingsreach:music.chapel_1 164
+chapel kingsreach:music.chapel_2 72
 market kingsreach:music.market_1 131
 raid kingsreach:music.raid_1 79
 tavern kingsreach:music.tavern_1 139
+tavern kingsreach:music.tavern_2 106
 town kingsreach:music.town_1 237
+town kingsreach:music.town_2 215
