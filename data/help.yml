@@ -1,4 +1,4 @@
-file-version: 16
+file-version: 17
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -30,6 +30,8 @@ topics:
     name: "<gold>Land claiming"
     lines:
       - "Claim land in the Wild to protect your builds. Spawn is already protected."
+      - "/skills | Mining, Woodcutting, Farming, Fishing, Hunting and Combat level up as you play (1 to 50), each with a perk and titles at 10, 25 and 50"
+      - "/class | At Craftsman, pick Miner, Woodsman, Farmer, Angler, Hunter or Warrior: that skill grows 50% faster with a stronger perk"
       - "/wild | Ride out to a random spot in the Wild"
       - "/skipnight | Vote to skip the night in the Wild. Half the players out there must agree."
       - "Tree Feller: sneak while chopping a log with an axe in the Wild and the whole tree comes down."

@@ -1,5 +1,23 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Skills and Classes"
+    date: "2026-12-30"
+    tag: "Major update"
+    lead: "Six skills that grow as you play, and a class to make one of them your own."
+    points:
+      - "Mining, Woodcutting, Farming, Fishing, Hunting and Combat each level from 1 to 50. Check them any time with /skills."
+      - "Every level makes its perk a little stronger: double ores, double logs, double crops, a second catch, extra drops from game and more damage against monsters."
+      - "Reach level 10, 25 and 50 in a skill for the titles Apprentice, Journeyman and Master. Masters are announced to the whole realm."
+      - "Once you're a Craftsman, choose a class with /class: Miner, Woodsman, Farmer, Angler, Hunter or Warrior. Your class's skill grows 50% faster and its perk is a quarter stronger. Your first choice is free."
+      - "Only the real work counts: blocks you placed yourself give no experience."
+  - title: "Founders and Sweethearts"
+    date: "2026-12-30"
+    tag: "Events"
+    lead: "Something special for the first week, and for Valentine's."
+    points:
+      - "Join during the Grand Opening, January 15 to 21, and you become a Founder: the title Founder of the Reach, the Founder's Spark trail and a Founder's Banner. They're never offered again."
+      - "From February 1 to 14 the Valentine's Crate opens in the market square, with the Rose Crown hat, the Cupid's Path trail, the titles the Sweetheart and the Beloved, sweets and roses."
+      - "Valentine's keys come from the vote shop and the store."
   - title: "Vaults and New Runes"
     date: "2026-12-30"
     tag: "New features"
