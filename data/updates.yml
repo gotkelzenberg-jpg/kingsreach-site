@@ -1,5 +1,16 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Vaults and New Runes"
+    date: "2026-12-30"
+    tag: "New features"
+    lead: "A private vault for your valuables, and seven new runes at the Runesmith."
+    points:
+      - "/vault opens your own private storage, a full double chest per page. No one can raid it, and you never lose it when you die. Merchants get one page, Barons two and the King's Council three, with extra pages for Courtiers, Nobles and Regents."
+      - "Magnet: what you mine or kill goes straight into your pack."
+      - "Greenthumb: harvest a ripe crop with your hoe and it's planted again from your seeds."
+      - "Excavator: dig a 3 by 3 square of dirt, sand or gravel with one swing of your shovel."
+      - "Owl's Eye sees in the dark, Scholar brings more experience, Second Wind heals you when you're nearly beaten, and Frostbite slows what you hit."
+      - "None of the runes copy a vanilla enchantment: every one does something the enchanting table can't."
   - title: "Timber, Trivia and Sunrise"
     date: "2026-12-30"
     tag: "Quality of life"

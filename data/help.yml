@@ -1,4 +1,4 @@
-file-version: 14
+file-version: 15
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -118,7 +118,8 @@ topics:
       - "/furniture | Chairs, beds, stoves and cupboards from Tomas the Carpenter (Merchant+)"
       - "/cosmetics | Trails, hats and titles to show off (hats need the resource pack)"
       - "Resource pack: accept it when you join for hats and music in town, the tavern, the chapel, the castle and raids. Missed it? Multiplayer, Kings Reach, Edit, Server Resource Packs: Enabled."
-      - "/runes | Custom enchant runes from the Runesmith"
+      - "/runes | 18 runes from the Runesmith, none of them vanilla: Magnet, Vein Miner, Greenthumb, Owl's Eye, Soulbound and more"
+      - "/vault | Private storage no one can raid, kept through death (Merchant+, more pages at Baron, the King's Council and with VIP)"
       - "/pwarp | Visit player warps, or make your own (Craftsman+)"
       - "/vote | Vote daily for points  ·  /voteshop to spend them"
       - "/vip | The Royal Court: monthly VIP ranks"
