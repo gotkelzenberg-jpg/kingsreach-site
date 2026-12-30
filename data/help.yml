@@ -1,4 +1,4 @@
-file-version: 10
+file-version: 12
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -102,7 +102,8 @@ topics:
       - "/arena | Raid the Catacombs, the Barrow and Dragon's Keep"
       - "/bounty | Put a price on a head, or collect one (Knight+)"
       - "/den | The Gambling Den  ·  /coinflip to bet another player"
-      - "/caravan | Lead a cargo mule through the Wild for profit (Merchant+). Bandits may strike."
+      - "/caravan | Lead a cargo mule through the Wild for profit (Merchant+). Ask Oswin in the market square. The depot yard is safe; the road is not."
+      - "Raid a caravan and its cargo spills as stolen crates. Only Corvin in the back alley buys them, and town guards seize them on sight."
       - "/wanted | Your wanted level  ·  /wanted list for the most wanted"
       - "Murder in the Wild or a caravan raid makes you wanted. Town guards arrest criminals: /bail to get out."
   court:

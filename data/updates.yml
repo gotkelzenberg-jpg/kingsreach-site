@@ -1,5 +1,15 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "The Caravan Road"
+    date: "2026-12-30"
+    tag: "Major update"
+    lead: "Merchants can now lead a pack mule across the Wild to three trading posts, and bandits can try to stop them."
+    points:
+      - "Talk to Oswin the Caravan Master in the market square to load a caravan. You and your mule start at the Caravan Depot, a walled yard by the lake in the Wild."
+      - "Lead the mule to Stonewatch, the Weary Wheel inn or Greenwood Camp before time runs out and the goods sell for more than you paid."
+      - "The depot yard and the trading posts are safe ground. The road between them is not: everyone hears when a caravan leaves the gate."
+      - "Raiders who bring down a mule get its cargo as stolen crates. Only Corvin in the back alley buys them, and the town guards seize them on sight."
+      - "The Caravan Depot has its own stop in the travel menu, under The Wild."
   - title: "Hats and Music"
     date: "2026-12-29"
     tag: "Major update"
