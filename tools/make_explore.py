@@ -181,7 +181,7 @@ body += f'''
             <li>{CK}<span><b>Jousting at the lists</b> every evening at 6 pm Central, for Knights and above.</span></li>
             <li>{CK}<span><b>The Gambling Den</b>: try your luck with Silas, if you dare.</span></li>
             <li>{CK}<span><b>Daily rewards</b> for logging in, and keys for voting for the server.</span></li>
-            <li>{CK}<span><b>King of the Hill</b> every night at 7 pm Central on a hill somewhere in the Wild. Gear is evened out, so skill wins.</span></li>
+            <li>{CK}<span><b>King of the Hill</b> every night at 7 pm Central at the King&rsquo;s Seat or the Broken Crown, two ruined strongholds in the Wild. Gear is evened out, so skill wins.</span></li>
           </ul>
           <p class="cmds"><code>/koth</code><code>/joust</code><code>/daily</code><code>/vote</code></p>
         </div>

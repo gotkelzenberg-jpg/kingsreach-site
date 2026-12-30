@@ -1,5 +1,14 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Two Hills to Hold"
+    date: "2026-12-30"
+    tag: "Events"
+    lead: "King of the Hill now has two real battlegrounds in the Wild, built into the land around them."
+    points:
+      - "The King's Seat rises from the savanna: a ruined stone ziggurat with three grand staircases and a throne at the summit."
+      - "The Broken Crown sits on a hilltop over the lake: a ruined fort with a broken curtain wall, a shattered tower, and a keep whose top holds the crown."
+      - "Each night's battle picks one of the two. Use /koth to see where the hill is, and /koth go to ride out once it starts."
+      - "Both hills are protected ground: no building or breaking, no monsters spawning, but plenty of fighting."
   - title: "The Caravan Road"
     date: "2026-12-30"
     tag: "Major update"
