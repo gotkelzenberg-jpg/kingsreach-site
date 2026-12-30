@@ -1,5 +1,16 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Fresh Crates for Launch"
+    date: "2026-12-30"
+    tag: "Launch"
+    lead: "New prizes in every crate, and an easier way to trade Crowns."
+    points:
+      - "The Wooden Crate now holds a Farmer's sack, the Greenthumb and Scholar runes, the Chef's Hat and the Ember Trail."
+      - "The Royal Chest adds the Magnet, Owl's Eye, Second Wind, Excavator and Frostbite runes, the Feathered Cap, the Blossom Trail and the title Ironhand."
+      - "The Dragon Hoard adds Vein Miner, Prospector III and stronger Frostbite and Second Wind runes, the Wizard's Hat, the title Stormborn and a Heavy Core for a mace."
+      - "The Royal Wardrobe adds the Ranger's Hood and the title the Velvet Hand."
+      - "Pay another player with /pay <player> <amount>, check your Crowns with /balance and see the richest in the realm with /baltop."
+      - "Everyone starts fresh on launch day: the beta is wiped, so every player begins as a Peasant with the King's Welcome."
   - title: "Skills and Classes"
     date: "2026-12-30"
     tag: "Major update"
@@ -15,7 +26,7 @@ updates:
     tag: "Events"
     lead: "Something special for the first week, and for Valentine's."
     points:
-      - "Join during the Grand Opening, January 15 to 21, and you become a Founder: the title Founder of the Reach, the Founder's Spark trail and a Founder's Banner. They're never offered again."
+      - "Join by the end of the Grand Opening week (January 15 to 21) and you become a Founder: the title Founder of the Reach, the Founder's Spark trail and a Founder's Banner. They're never offered again."
       - "From February 1 to 14 the Valentine's Crate opens in the market square, with the Rose Crown hat, the Cupid's Path trail, the titles the Sweetheart and the Beloved, sweets and roses."
       - "Valentine's keys come from the vote shop and the store."
   - title: "Vaults and New Runes"

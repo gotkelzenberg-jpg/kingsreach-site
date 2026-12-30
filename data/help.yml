@@ -1,4 +1,4 @@
-file-version: 17
+file-version: 18
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -17,6 +17,7 @@ topics:
       - "/market | Buy from the Royal Market"
       - "/ah | Auction house  ·  /shops for the shop directory"
       - "/post | Letters, Crowns and gifts, even offline"
+      - "/balance | Your Crowns  ·  /pay <player> <amount>  ·  /baltop"
       - "/daily | Daily login reward"
       - "/arena | Raids  ·  /joust tourneys  ·  /den gambling"
       - "/tpa | Ask to teleport to a player  ·  /msg to whisper"

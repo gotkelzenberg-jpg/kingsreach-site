@@ -1,4 +1,4 @@
-file-version: 3
+file-version: 4
 # Kits (/kits). Everyone can claim the daily, weekly and monthly kits. Special kits are won from crates
 # and kept for good, then claimed again every "cooldown".
 #
@@ -8,18 +8,35 @@ file-version: 3
 #   rank:     lowest rank that may claim it (optional)
 #   special:  true = must be unlocked first (a crate prize with  kit: <id>), or /kr kit unlock <player> <id>
 #   items:    MATERIAL:amount  or  MATERIAL:amount:Display name  or  MATERIAL:1:Display name|enchant=level,enchant=level
+#             after the | also: lore=A line of lore (no commas or colons), color=#rrggbb (leather), book=<id> (books below)
 #   also crowns, xp and keys {crate: n}, like quest rewards. Items that don't fit go to the Royal Post.
 # Edit and /kr reload.
 
 kits:
   # Given once on a player's first join (and shown in /kits).
   starter:
-    name: "<#e0b040>Starter Kit"
+    name: "<#e0b040>The King's Welcome"
     icon: CHEST
     cooldown: once
     slot: 10
-    crowns: 100
-    items: ["STONE_PICKAXE:1", "STONE_AXE:1", "STONE_HOE:1", "STONE_SHOVEL:1", "STONE_SWORD:1", "BREAD:16", "WHEAT_SEEDS:16"]
+    crowns: 250
+    keys: {common: 1}
+    items:
+      - "STONE_PICKAXE:1:<#c8a165>Quarry Pick|efficiency=1,lore=Brann's spare. Bring it back sharp."
+      - "STONE_AXE:1:<#c8a165>Woodsman's Hatchet|lore=For the Lumber Grove and the Wild."
+      - "STONE_HOE:1:<#c8a165>Farmhand's Hoe|lore=The Wheat Field is waiting."
+      - "STONE_SWORD:1:<#c8a165>Squire's Blade|lore=Keep it close after dark."
+      - "GOLDEN_SHOVEL:1:<gold>Claim Shovel|lore=Mark out your land in the Wild.,lore=Right-click two corners to claim."
+      - "LEATHER_HELMET:1:<#b22222>Squire's Cap|color=#b22222"
+      - "LEATHER_CHESTPLATE:1:<#b22222>Squire's Tunic|color=#b22222,lore=In the colours of the Reach."
+      - "LEATHER_LEGGINGS:1:<#e0b040>Squire's Trousers|color=#d4a017"
+      - "LEATHER_BOOTS:1:<#b22222>Squire's Boots|color=#b22222"
+      - "BREAD:16"
+      - "COOKED_CHICKEN:8"
+      - "TORCH:32"
+      - "RED_BED:1"
+      - "WHEAT_SEEDS:16"
+      - "WRITTEN_BOOK:1:<gold>A Letter from the King|book=welcome"
 
   daily:
     name: "<#e0b040>Daily Rations"
@@ -240,3 +257,14 @@ crate-prizes:
     - {name: "<gold>Delver's Kit (keep forever)", icon: IRON_PICKAXE, weight: 2, kit: delver}
   dragon:
     - {name: "<gold>Squire's Kit (keep forever)", icon: IRON_SWORD, weight: 4, kit: squire}
+
+# Written books for kits (book=<id> on a WRITTEN_BOOK item). One string per page, MiniMessage colours.
+books:
+  welcome:
+    title: "A Letter from the King"
+    author: "King Edric"
+    pages:
+      - "<dark_red><b>Welcome to\nKings Reach</b></dark_red>\n\n<black>The island floats, the Charter is broken, and the realm needs hands.\n\nStart with <dark_blue>/tutorial</dark_blue>, then speak to <dark_blue>Sir Aldric</dark_blue> in the Great Hall.\n\n<i>- Edric, by the grace of the Reach</i>"
+      - "<dark_red><b>Making a living</b></dark_red>\n\n<black>Work the fields, mines and groves, then <dark_blue>/sell</dark_blue> what you gather.\n\nSave up and <dark_blue>/rankup</dark_blue>. Every rank opens new work.\n\n<dark_blue>/quests</dark_blue> and <dark_blue>/daily</dark_blue> pay too."
+      - "<dark_red><b>Handy commands</b></dark_red>\n\n<dark_blue>/warp</dark_blue> travel\n<dark_blue>/wild</dark_blue> ride out\n<dark_blue>/market</dark_blue> buy and sell\n<dark_blue>/skills</dark_blue> your skills\n<dark_blue>/kits</dark_blue> free kits\n<dark_blue>/vote</dark_blue> vote rewards\n<dark_blue>/help</dark_blue> everything else"
+      - "<dark_red><b>The rules</b></dark_red>\n\n<black>Be kind. No cheats, no griefing, no stealing from claims.\n\nClaim your land with the golden shovel.\n\nTrouble? <dark_blue>/report</dark_blue> and staff will help.\n\n<dark_red>Long live the Reach!</dark_red>"

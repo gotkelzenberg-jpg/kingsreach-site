@@ -1,16 +1,18 @@
+file-version: 5
 # Crates. Put a chest (or any block) in the market square, look at it and run /kr crate set <id>.
 # Right-click with a key to open, left-click to see the prizes and their chances.
 # Keys live on the player's account: /keys to check. Staff: /kr key give <player> <crate> <amount>
 # (a vote plugin can run that command as a vote reward).
 # Each prize: name, icon, weight (higher = more common) and rewards: crowns, xp, items, keys, title, commands.
+# crowns: "1h" pays an hour of the winner's rank wage (see ranks.yml), so a purse matters at every rank.
 # Prizes at 5% or rarer are announced to the whole server.
 
 crates:
   common:
     display: "<#c8a165>Wooden Crate"
     prizes:
-      - {name: "<gold>150 Crowns", icon: GOLD_NUGGET, weight: 20, crowns: 150}
-      - {name: "<gold>400 Crowns", icon: GOLD_INGOT, weight: 10, crowns: 400}
+      - {name: "<gold>A small purse <gray>(10 min wages)", icon: GOLD_NUGGET, weight: 20, crowns: "10m"}
+      - {name: "<gold>A fat purse <gray>(25 min wages)", icon: GOLD_INGOT, weight: 10, crowns: "25m"}
       - {name: "<white>64 Oak Logs", icon: OAK_LOG, weight: 10, items: ["OAK_LOG:64"]}
       - {name: "<white>16 Iron Ingots", icon: IRON_INGOT, weight: 10, items: ["IRON_INGOT:16"]}
       - {name: "<white>32 Cooked Beef", icon: COOKED_BEEF, weight: 10, items: ["COOKED_BEEF:32"]}
@@ -25,13 +27,18 @@ crates:
       - {name: "<aqua>Royal Chest key", icon: TRIPWIRE_HOOK, weight: 4, keys: {royal: 1}}
       - {name: "<aqua>Name Tag", icon: NAME_TAG, weight: 3, items: ["NAME_TAG:1"]}
       - {name: "<aqua>2 Diamonds", icon: DIAMOND, weight: 2, items: ["DIAMOND:2"]}
+      - {name: "<white>Farmer's sack", icon: WHEAT_SEEDS, weight: 6, items: ["WHEAT_SEEDS:32", "CARROT:16", "POTATO:16", "BONE_MEAL:16"]}
+      - {name: "<light_purple>Rune of Greenthumb", icon: PAPER, weight: 3, commands: ["kr rune give %player% greenthumb 1"]}
+      - {name: "<light_purple>Rune of Scholar I", icon: PAPER, weight: 3, commands: ["kr rune give %player% scholar 1"]}
+      - {name: "<light_purple>Chef's Hat", icon: CAKE, weight: 2, cosmetic: "hat:chef"}
+      - {name: "<light_purple>Ember Trail", icon: BLAZE_POWDER, weight: 2, cosmetic: "trail:embers"}
 
   royal:
     display: "<gold>Royal Chest"
     prizes:
-      - {name: "<gold>1,500 Crowns", icon: GOLD_INGOT, weight: 24, crowns: 1500}
+      - {name: "<gold>A royal purse <gray>(1 hour's wages)", icon: GOLD_INGOT, weight: 24, crowns: "1h"}
       - {name: "<aqua>4 Diamonds", icon: DIAMOND, weight: 12, items: ["DIAMOND:4"]}
-      - {name: "<gold>4,000 Crowns", icon: GOLD_BLOCK, weight: 10, crowns: 4000}
+      - {name: "<gold>A coffer <gray>(2.5 hours' wages)", icon: GOLD_BLOCK, weight: 10, crowns: "2.5h"}
       - {name: "<white>Diamond Pickaxe", icon: DIAMOND_PICKAXE, weight: 9, items: ["DIAMOND_PICKAXE:1"]}
       - {name: "<white>16 Gold Ingots", icon: GOLD_INGOT, weight: 9, items: ["GOLD_INGOT:16"]}
       - {name: "<white>16 Obsidian", icon: OBSIDIAN, weight: 8, items: ["OBSIDIAN:16"]}
@@ -45,15 +52,24 @@ crates:
       - {name: "<light_purple>Dragon Hoard key", icon: TRIPWIRE_HOOK, weight: 4, keys: {dragon: 1}}
       - {name: "<light_purple>Shulker Box", icon: SHULKER_BOX, weight: 3, items: ["SHULKER_BOX:1"]}
       - {name: "<light_purple>Soulfire Trail", icon: SOUL_LANTERN, weight: 3, commands: ["kr cosmetic give %player% trail:souls"]}
+      - {name: "<light_purple>Rune of Magnet", icon: PAPER, weight: 4, commands: ["kr rune give %player% magnet 1"]}
+      - {name: "<light_purple>Rune of Owl's Eye", icon: PAPER, weight: 4, commands: ["kr rune give %player% owls_eye 1"]}
+      - {name: "<light_purple>Rune of Second Wind I", icon: PAPER, weight: 4, commands: ["kr rune give %player% second_wind 1"]}
+      - {name: "<light_purple>Rune of Scholar II", icon: PAPER, weight: 4, commands: ["kr rune give %player% scholar 2"]}
+      - {name: "<light_purple>Rune of Excavator", icon: PAPER, weight: 3, commands: ["kr rune give %player% excavator 1"]}
+      - {name: "<light_purple>Rune of Frostbite I", icon: PAPER, weight: 3, commands: ["kr rune give %player% frostbite 1"]}
+      - {name: "<light_purple>Feathered Cap", icon: FEATHER, weight: 3, cosmetic: "hat:feathered"}
+      - {name: "<light_purple>Blossom Trail", icon: PINK_PETALS, weight: 3, cosmetic: "trail:petals"}
+      - {name: "<light_purple>Title: Ironhand", icon: NAME_TAG, weight: 3, cosmetic: "title:ironhand"}
       - {name: "<light_purple>Enchanted Golden Apple", icon: ENCHANTED_GOLDEN_APPLE, weight: 2, items: ["ENCHANTED_GOLDEN_APPLE:1"]}
 
   dragon:
     display: "<dark_purple>Dragon Hoard"
     prizes:
-      - {name: "<gold>10,000 Crowns", icon: GOLD_BLOCK, weight: 24, crowns: 10000}
+      - {name: "<gold>A dragon's coffer <gray>(4 hours' wages)", icon: GOLD_BLOCK, weight: 24, crowns: "4h"}
       - {name: "<aqua>16 Diamonds", icon: DIAMOND_BLOCK, weight: 15, items: ["DIAMOND:16"]}
       - {name: "<white>Netherite Ingot", icon: NETHERITE_INGOT, weight: 12, items: ["NETHERITE_INGOT:1"]}
-      - {name: "<gold>25,000 Crowns", icon: GOLD_BLOCK, weight: 8, crowns: 25000}
+      - {name: "<gold>A dragon's hoard <gray>(10 hours' wages)", icon: GOLD_BLOCK, weight: 8, crowns: "10h"}
       - {name: "<white>3 Enchanted Golden Apples", icon: ENCHANTED_GOLDEN_APPLE, weight: 8, items: ["ENCHANTED_GOLDEN_APPLE:3"]}
       - {name: "<white>64 Bottles o' Enchanting", icon: EXPERIENCE_BOTTLE, weight: 8, items: ["EXPERIENCE_BOTTLE:64"]}
       - {name: "<white>2 Shulker Boxes", icon: SHULKER_BOX, weight: 7, items: ["SHULKER_BOX:2"]}
@@ -65,10 +81,17 @@ crates:
       - {name: "<light_purple>Title: Dragonslayer", icon: NAME_TAG, weight: 4, title: "Dragonslayer"}
       - {name: "<light_purple>Starlight Trail", icon: END_ROD, weight: 4, commands: ["kr cosmetic give %player% trail:stars"]}
       - {name: "<light_purple>Rune of Soulbound", icon: ECHO_SHARD, weight: 4, commands: ["kr rune give %player% soulbound 1"]}
+      - {name: "<light_purple>Rune of Vein Miner", icon: PAPER, weight: 3, commands: ["kr rune give %player% vein_miner 1"]}
+      - {name: "<light_purple>Rune of Frostbite II", icon: PAPER, weight: 3, commands: ["kr rune give %player% frostbite 2"]}
+      - {name: "<light_purple>Rune of Second Wind II", icon: PAPER, weight: 3, commands: ["kr rune give %player% second_wind 2"]}
+      - {name: "<light_purple>Rune of Prospector III", icon: PAPER, weight: 2, commands: ["kr rune give %player% prospector 3"]}
+      - {name: "<light_purple>Wizard's Hat", icon: AMETHYST_SHARD, weight: 3, cosmetic: "hat:wizard"}
+      - {name: "<gold>Title: Stormborn", icon: NAME_TAG, weight: 2, cosmetic: "title:stormborn"}
+      - {name: "<light_purple>Heavy Core", icon: HEAVY_CORE, weight: 2, items: ["HEAVY_CORE:1"]}
       - {name: "<dark_purple>Dragon Egg", icon: DRAGON_EGG, weight: 1, items: ["DRAGON_EGG:1"]}
 
   # VIP: Wardrobe keys come with the monthly VIP perks (/vip claim). Cosmetics only.
-  # "cosmetic:" gives a trail or title; if they already own it, the key is handed back.
+  # "cosmetic:" gives a trail, title or hat; if they already own it, the key is handed back.
   wardrobe:
     display: "<light_purple>Royal Wardrobe"
     prizes:
@@ -82,4 +105,26 @@ crates:
       - {name: "<light_purple>Title: of Royal Blood", icon: NAME_TAG, weight: 5, cosmetic: "title:royal_blood"}
       - {name: "<light_purple>Wraithwalk trail", icon: SCULK, weight: 4, cosmetic: "trail:wraith"}
       - {name: "<gold>Gilded Halo trail", icon: TOTEM_OF_UNDYING, weight: 3, cosmetic: "trail:gilded"}
+      - {name: "<light_purple>Flower Crown hat", icon: PINK_PETALS, weight: 10, cosmetic: "hat:flower_crown"}
+      - {name: "<light_purple>Jester's Cap hat", icon: BELL, weight: 7, cosmetic: "hat:jester"}
+      - {name: "<gold>Silver Circlet hat", icon: IRON_NUGGET, weight: 4, cosmetic: "hat:circlet"}
+      - {name: "<light_purple>Ranger's Hood", icon: BROWN_WOOL, weight: 8, cosmetic: "hat:hood"}
+      - {name: "<light_purple>Title: the Velvet Hand", icon: NAME_TAG, weight: 4, cosmetic: "title:velvet"}
       - {name: "<white>Decorator's bundle", icon: FLOWER_POT, weight: 12, items: ["FLOWER_POT:8", "CANDLE:16", "LANTERN:8", "PAINTING:4", "ITEM_FRAME:8"]}
+
+  # Valentine's (February 1-14 every year: "season" in config.yml). Keys sell in the store and the vote shop
+  # all year round, but the crate only opens in season. Place it in the market square with /kr crate set valentine
+  # for the fortnight, and /kr crate remove after (keys keep until next year).
+  valentine:
+    display: "<#ff6f96>Valentine's Crate"
+    season: valentines
+    prizes:
+      - {name: "<#ff6f96>Title: the Sweetheart", icon: NAME_TAG, weight: 16, cosmetic: "title:sweetheart"}
+      - {name: "<#ff6f96>Title: the Beloved", icon: NAME_TAG, weight: 12, cosmetic: "title:beloved"}
+      - {name: "<#ff6f96>Cupid's Path trail", icon: PINK_DYE, weight: 10, cosmetic: "trail:cupid"}
+      - {name: "<light_purple>Lovestruck trail", icon: POPPY, weight: 8, cosmetic: "trail:hearts"}
+      - {name: "<gold>Rose Crown hat", icon: POPPY, weight: 5, cosmetic: "hat:rose_crown"}
+      - {name: "<white>Box of sweets", icon: COOKIE, weight: 18, items: ["COOKIE:16", "CAKE:1", "PUMPKIN_PIE:4", "HONEY_BOTTLE:2"]}
+      - {name: "<white>A dozen roses", icon: ROSE_BUSH, weight: 16, items: ["ROSE_BUSH:4", "POPPY:12", "PINK_TULIP:8", "PEONY:4"]}
+      - {name: "<gold>Purse of Crowns", icon: GOLD_INGOT, weight: 12, crowns: "30m"}
+      - {name: "<gold>Royal Chest key", icon: TRIPWIRE_HOOK, weight: 3, keys: {royal: 1}}
