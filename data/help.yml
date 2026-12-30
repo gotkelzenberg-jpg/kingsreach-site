@@ -1,4 +1,4 @@
-file-version: 12
+file-version: 13
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -87,7 +87,7 @@ topics:
       - "/forge | Sell crafted tools and armour to Hilda (Craftsman+)"
       - "/ah | Auction your goods to other players"
       - "/shops | Browse and visit players' shops  ·  /chestshop for a shop on your land"
-      - "/treasure | Treasure maps for the bold (Baron+)"
+      - "/treasure | Treasure maps that lead out into the Wild (Baron+)"
       - "Rewards from votes, dailies and events grow with your rank."
       - "Prices move: flooding the market lowers a price, and the crier calls out goods in demand."
       - "/steward | The elected Steward: tax, decrees, elections and recalls"

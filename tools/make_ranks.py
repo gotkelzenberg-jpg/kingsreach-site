@@ -10,7 +10,7 @@ BLURB = {
     'craftsman': 'Set up shop. Open chest shops on your land, advertise them in the shop directory and have Hilda forge better tools.',
     'merchant': 'Trade in bulk. Work the coal mine, fill contracts, take out Banner adverts for your shop and lead caravans through the Wild.',
     'knight': 'Take up the sword. Raid the Catacombs, hunt wanted criminals for their bounties and ride in the jousts.',
-    'baron': 'Gold and glory. Mine gold, follow treasure maps into the resource world and brave the Barrow.',
+    'baron': 'Gold and glory. Mine gold, follow treasure maps out into the Wild and brave the Barrow.',
     'lord': 'The deep mine opens its diamonds, lapis and redstone, and royal treasure maps send you after the richest hoards.',
     'kings_council': 'Hunt the royal grounds, face Vorthax’s champion in the Dragon’s Keep, and when you’re ready, prestige into a new story.',
 }
