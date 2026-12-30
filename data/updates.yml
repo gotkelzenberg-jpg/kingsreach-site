@@ -1,5 +1,15 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Timber, Trivia and Sunrise"
+    date: "2026-12-30"
+    tag: "Quality of life"
+    lead: "Fell whole trees, vote the night away in the Wild, and win Crowns in chat."
+    points:
+      - "Tree Feller: in the Wild, sneak while chopping a log with an axe and the whole tree comes down. Your axe wears for every log, just as if you chopped them one by one."
+      - "Out in the Wild at night? Type /skipnight. Once half the players in the Wild agree, the sun comes up and any storm clears."
+      - "Chat games pop up every half hour or so: unscramble a word, type a code first, solve a quick sum or answer Kings Reach trivia. The first right answer wins 250 Crowns."
+      - "Raids now show which wave you're on and how many monsters are left, and you come out of a raid healed and fed. Raid monsters hit back properly now, and Dragon's Keep is longer, with a much tougher Vorthax."
+      - "Titles now follow your name, treasure maps lead out into the Wild, and the Royal Hunting Grounds hold twice as much game."
   - title: "Two Hills to Hold"
     date: "2026-12-30"
     tag: "Events"

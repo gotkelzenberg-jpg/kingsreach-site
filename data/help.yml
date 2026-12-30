@@ -1,4 +1,4 @@
-file-version: 13
+file-version: 14
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -31,6 +31,8 @@ topics:
     lines:
       - "Claim land in the Wild to protect your builds. Spawn is already protected."
       - "/wild | Ride out to a random spot in the Wild"
+      - "/skipnight | Vote to skip the night in the Wild. Half the players out there must agree."
+      - "Tree Feller: sneak while chopping a log with an axe in the Wild and the whole tree comes down."
       - "Hold a golden shovel and right-click two opposite corners to claim."
       - "Right-click a claim corner with the shovel, then a new spot, to resize."
       - "Right-click with a stick to see whose land you are on."
@@ -100,6 +102,7 @@ topics:
       - "/koth | Where the hill is  ·  /koth go to ride out when it's on"
       - "/joust | Enter the jousting tourney (Knight+)"
       - "/arena | Raid the Catacombs, the Barrow and Dragon's Keep"
+      - "Chat games pop up every half hour or so: unscramble a word, type a code first, solve a sum or answer trivia to win Crowns."
       - "/bounty | Put a price on a head, or collect one (Knight+)"
       - "/den | The Gambling Den  ·  /coinflip to bet another player"
       - "/caravan | Lead a cargo mule through the Wild for profit (Merchant+). Ask Oswin in the market square. The depot yard is safe; the road is not."
