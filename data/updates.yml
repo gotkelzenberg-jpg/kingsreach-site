@@ -1,5 +1,22 @@
 # Update notes for /updates/. Newest first. Player-facing: what changed for them, not how.
 updates:
+  - title: "Hats and Music"
+    date: "2026-12-29"
+    tag: "Major update"
+    lead: "Kings Reach now has its own resource pack: eight hats to wear and music for every corner of town."
+    points:
+      - "Accept the resource pack when you join. It's small, it's optional, and you can switch it on later in Multiplayer, Kings Reach, Edit, Server Resource Packs."
+      - "Eight hats in /cosmetics: a Golden Crown, a Silver Circlet, a Feathered Cap, a Ranger's Hood, a Wizard's Hat, a Jester's Cap, a Flower Crown and a Chef's Hat. Buy them with Crowns, find them in the Wardrobe crate, or earn them in the vote shop."
+      - "Music that changes as you walk: lutes in town, a lively tune in the tavern, a feast at the market, chant in the chapel and a fanfare at the castle."
+      - "Raids get battle music, and Vorthax gets a theme of his own in Dragon's Keep."
+  - title: "The Apothecary and the Tavern"
+    date: "2026-12-29"
+    tag: "New shops"
+    lead: "Potions from Pell, drinks and hot meals from Barnaby, and a General Store worth visiting."
+    points:
+      - "Pell the Apothecary sells over twenty potions, from Healing to the Turtle Master. Stronger brews unlock as you rank up, and he buys brewing ingredients too."
+      - "Barnaby's tavern, the Drunken Dragon, pours drinks with short effects, from a Mug of Ale to the King's Reserve, and every drink comes with a rumour. Buy a round for the house and everyone nearby drinks on you."
+      - "Goodwife Marta's General Store now stocks food, lanterns, beds, furnaces, tools, buckets, compasses and more."
   - title: "Market Day and the Carpenter"
     date: "2026-12-28"
     tag: "Major update"
