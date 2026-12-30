@@ -1,4 +1,4 @@
-file-version: 15
+file-version: 16
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -99,6 +99,7 @@ topics:
     name: "<gold>Events and raids"
     lines:
       - "Every day, Central time: fishing at noon and 5 pm, jousting at 6 pm, King of the Hill at 7 pm."
+      - "Every Friday at 8 pm Central: the fireworks show over the village, with its own music. /spawn to watch."
       - "/koth | Where the hill is  ·  /koth go to ride out when it's on"
       - "/joust | Enter the jousting tourney (Knight+)"
       - "/arena | Raid the Catacombs, the Barrow and Dragon's Keep"
