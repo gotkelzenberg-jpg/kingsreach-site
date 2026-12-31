@@ -9,7 +9,7 @@ file-version: 5
 
 crates:
   common:
-    display: "<#c8a165>Wooden Crate"
+    display: "<#c8a165>Common Crate"
     prizes:
       - {name: "<gold>A small purse <gray>(10 min wages)", icon: GOLD_NUGGET, weight: 20, crowns: "10m"}
       - {name: "<gold>A fat purse <gray>(25 min wages)", icon: GOLD_INGOT, weight: 10, crowns: "25m"}

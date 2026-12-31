@@ -58,7 +58,7 @@ RUNES = [
 runes = ''.join(f'<li><b>{n}</b><span>{d}</span></li>' for n, d in RUNES)
 
 ARENAS = [
-    ('The Catacombs', 'Knight', 'feat-bosses', 'Five waves of the restless dead in the crypt beneath the ruined chapel, south of town.', 'Up to 4 players', '♔ 700 and a Wooden Crate key'),
+    ('The Catacombs', 'Knight', 'feat-bosses', 'Five waves of the restless dead in the crypt beneath the ruined chapel, south of town.', 'Up to 4 players', '♔ 700 and a Common Crate key'),
     ('The Barrow', 'Baron', 'lost', 'Six waves inside the Barrow King’s burial mound, ringed by standing stones in the south-west: strays, wither skeletons, a ravager.', 'Up to 4 players', '♔ 1,000 and a Royal Chest key'),
     ("Dragon's Keep", "King's Council", 'feat-bosses', 'A burnt fortress on the island’s highest peak. Fight through blazes and wither skeletons, then face Vorthax’s champion.', 'Up to 5 players', '♔ 3,000 and a Dragon Hoard key'),
 ]
