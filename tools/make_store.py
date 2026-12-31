@@ -50,6 +50,7 @@ faq = [
  ('Can I cancel?', 'Yes, at any time from the receipt Tebex emails you. Your perks stay until the end of the month you paid for, then switch off. Your homes, builds, Crowns and anything you earned in game stay yours.'),
  ('Can I change tier?', 'Yes. Cancel your current subscription and start the new one, or ask on Discord and staff will help.'),
  ('Does VIP make me stronger?', 'No. Ranks, Crowns, gear and prices are earned by playing. VIP gives looks, convenience and story, and the Royal Decree helps the whole server equally.'),
+ ('Need help with a purchase?', 'Email support@kingsreach.net with your Minecraft name and the receipt number from Tebex, and we will sort it out. You can also ask in the Discord.'),
  ('Who handles payment?', 'Tebex, a payment platform used by thousands of game servers. Kings Reach never sees your card details. Questions about a charge go to Tebex support, linked on your receipt.'),
  ('Is this store run by Mojang?', 'No. Kings Reach is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.'),
 ]
