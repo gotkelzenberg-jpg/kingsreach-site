@@ -7,6 +7,7 @@
 // /api/auth/logout   POST     sign out                        /api/me                     who is signed in, and their player
 // /api/link/confirm  POST     {code} link the signed-in user  /api/link/unlink   POST     remove the link
 // /api/bridge/code   POST     (server) register a /link code  /api/bridge/stats  POST     (server) player stats
+// /api/bridge/links  POST     (server) linked Discord accounts, for the bot
 // /api/leaderboard            top players, for the site
 
 const SESSION_DAYS = 30;
@@ -272,6 +273,12 @@ async function bridge(request, env, p) {
           n(r.story), n(r.quests), n(r.keys), n(r.votes), n(r.streak), n(r.bosses), now));
     if (stmts.length) await env.DB.batch(stmts);
     return json({ ok: true, saved: stmts.length });
+  }
+
+  if (p === '/api/bridge/links') {
+    // Linked accounts for the in-game Discord bot: who gets rewards from chat games and giveaways.
+    const res = await env.DB.prepare('SELECT u.discord_id AS d, u.mc_uuid AS u, COALESCE(p.name, \'\') AS n FROM users u LEFT JOIN players p ON p.uuid = u.mc_uuid WHERE u.mc_uuid IS NOT NULL').all();
+    return json({ ok: true, links: res.results || [] });
   }
 
   return json({ error: 'Not found' }, 404);
