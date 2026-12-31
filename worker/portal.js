@@ -8,6 +8,7 @@
 // /api/link/confirm  POST     {code} link the signed-in user  /api/link/unlink   POST     remove the link
 // /api/bridge/code   POST     (server) register a /link code  /api/bridge/stats  POST     (server) player stats
 // /api/bridge/links  POST     (server) linked Discord accounts, for the bot
+// /api/bridge/reset  POST     (server) {confirm:'wipe'} empty the leaderboard after a launch wipe
 // /api/leaderboard            top players, for the site
 
 const SESSION_DAYS = 30;
@@ -273,6 +274,13 @@ async function bridge(request, env, p) {
           n(r.story), n(r.quests), n(r.keys), n(r.votes), n(r.streak), n(r.bosses), now));
     if (stmts.length) await env.DB.batch(stmts);
     return json({ ok: true, saved: stmts.length });
+  }
+
+  if (p === '/api/bridge/reset') {
+    // Launch wipe on the server: empty the leaderboard. Accounts and Discord links stay.
+    if (body.confirm !== 'wipe') return json({ error: 'Missing confirm' }, 400);
+    await env.DB.prepare('DELETE FROM players').run();
+    return json({ ok: true });
   }
 
   if (p === '/api/bridge/links') {
