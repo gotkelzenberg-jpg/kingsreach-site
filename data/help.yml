@@ -1,4 +1,4 @@
-file-version: 19
+file-version: 20
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -24,6 +24,7 @@ topics:
       - "/link | Link your account to kingsreach.net"
       - "/rules | The Laws of the Realm"
       - "/report | Report a player or a bug to staff"
+      - "/graves | Where your graves are. Die with items and they wait in a grave where you fell: right-click it to take them back."
       - "/quest find <name> | Directions to any townsperson (or click a name in a quest)"
   claims:
     slot: 21
