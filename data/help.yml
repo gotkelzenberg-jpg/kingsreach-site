@@ -1,4 +1,4 @@
-file-version: 18
+file-version: 19
 # The /help menu (also /guide). Edit freely; /kr reload picks changes up.
 # Each topic is one button. Lines are "command | what it does"; a line with no "|" is plain text.
 # Clicking a topic lists it in chat, where every command can be clicked.
@@ -102,7 +102,9 @@ topics:
     name: "<gold>Events and raids"
     lines:
       - "Every day, Central time: fishing at noon and 5 pm, jousting at 6 pm, King of the Hill at 7 pm."
-      - "Every Friday at 8 pm Central: the fireworks show over the village, with its own music. /spawn to watch."
+      - "Every Friday at 8 pm Central: the fireworks show over the village, with searchlights, a crown in the sky and its own music. /spawn to watch."
+      - "Siege Night, Wednesdays and Sundays at 7:30 pm Central: raiders storm the village in waves. Every kill pays Crowns, and felling the Warlord, Grimwald the Black Baron, wins rewards for every defender. /spawn to defend."
+      - "The wandering merchant, Tobias, sets up somewhere new every day from 6 to 9 pm Central with rare goods. The town crier says where; right-click him to trade."
       - "/koth | Where the hill is  ·  /koth go to ride out when it's on"
       - "/joust | Enter the jousting tourney (Knight+)"
       - "/arena | Raid the Catacombs, the Barrow and Dragon's Keep"
